@@ -1201,4 +1201,144 @@ Ou quelque chose comme ça, il y en a trop des inégalités dans ce cours.
 J'écrirais tout ça bien demain, une fois reposée.
 
 ---
-### Suite
+### 21
+a)
+(i)
+Soit $X\in \mathrm{Ker}H$
+$$
+\begin{align*}
+HX&=0&&\cr
+H^{T}HX&=0&&\cr
+X&\in\mathrm{Ker}H^{T}H&&\cr
+\end{align*}
+$$
+Soit $X\in \mathrm{Ker}H^{T}H$
+$$
+\begin{align*}
+H^{T}HX&=0&&\cr
+X^{T}H^{T}HX&=0&&\cr
+\|HX\|&=0&&\cr
+X&\in\mathrm{Ker}H&&\cr
+\end{align*}
+$$
+(ii)
+On a $x_{j}=\sum_{i=1}^{n}<o_{i}: x_{j}>o_{i}$.
+Ainsi, en habillant la matrice bien, ça se voit.
+
+(iii)
+$$
+\begin{align*}
+[H^{T}\times H]_{i,j}&=\sum_{k=1}^{n}[H^{T}]_{i,k}[H]_{k,j}&&\cr
+&=\sum_{k=1}^{n}<x_{k}:o_{i}>\cdot<x_{k}:o_{j}>&&\cr
+&=\sum_{k=1}^{n}< x_{k}: <x_{k}:o_{i}>o_{j}>&&\cr
+&=<\sum_{k=1}^{n}x_{k}:o_{j}>\cdot<\sum_{k=1}^{n} x_{k}:o_{j}>&&\cr
+\end{align*}
+$$
+Bon, malgré l'aide de mes camarades, je n'y arrive pas, je suis trop nulle.
+
+Par contre, en admettant le résultat précédent,
+$$
+\begin{align*}
+\mathrm{rg}(x_{1},\dots,x_{p})&=\mathrm{rg}H&&\cr
+&=\mathrm{rg}H^{T}H&&\cr
+&=\mathrm{rg}G(x_{1},\dots,x_{p}).&&\cr
+\end{align*}
+$$
+
+b)
+(i)
+Par définition de $p$:
+$$
+p(x)\in F\;\implies\;p(x)=\sum_{i=1}^{n} \alpha_{i}x_{i.}
+$$
+(ii)
+Bon, là ça commence à devenir un peu compliqué...
+
+---
+### 34
+a)
+SBP: facile
+D: polynôme nul ssi les $a_{k}$ sont distincts.
+
+b)
+C'est le noyau d'une application linéaire, associée à la multiplication par un vecteur $v$ tq
+$$
+\forall P\in F,\;<P:v> =0
+$$
+Ainsi $v=1$ convient.
+
+c)
+On va calculer le projeté de $X^{n}$ sur $\mathrm{Vect}(v)$.
+$$
+p(X^{n})=<v:X^{n}>v.
+$$
+Ainsi
+$$
+\begin{align*}
+d(X^{n},F)&=\|<v:X^{n}>v\|&&\cr
+&=|\sum_{k=0}^{n} a_{k}^{n}|\cdot\|v\|&&\cr
+&=|\sum_{k=0}^{n} a_{k}^{n}|\cdot n.&&\cr
+\end{align*}
+$$
+
+---
+### 35
+a)
+Espace vectoriel
+- Contient 0
+- Stable par CL (voir ligne suivante)
+
+Cette application est bien définie par $|ab|\leq \frac{1}{2}(a^{2}+b^{2})$.
+
+Produit scalaire
+- Symétrique, par commutativité du produit réel
+- Bilinéaire, par bilinéarité du produit réel et linéarité de l'intégrale
+- Positivité, évident
+- Définition, par la continuité
+
+b)
+Mq $f_{n}\in E$
+- $f_{n}\in \mathcal{C}^{0}(]0;1])$
+- En 0, $|f_{n}^{2}|\sim \frac{1}{t^{2}}(t^{n+1}\ln(t))^{2}$, et donc par croissance comparée, puis comparaison des intégrales.
+
+En posant $u=\ln(t)$, $\mathrm{d}u= \frac{1}{t}\mathrm{d}t\;\implies\;\mathrm{d}t=e^{u}\mathrm{d}u$.
+$$
+\begin{align*}
+I_{n}&=\int_{0}^{1}f_{n}(t)\mathrm{d}t&&\cr
+&=\int_{0}^{1}t^{n}\ln(t)\mathrm{d}t &&\cr
+&=\int_{-\infty}^{0}e^{un}ue^{u}\mathrm{d}u&&\cr
+&=\int_{-\infty}^{0}e^{(n+1)u}u\mathrm{d}u&&\cr
+&=\frac{1}{n+1}\left( \left[ e^{(n+1)u}u \right]_{u\to-\infty}^{0}-\int_{-\infty}^{0}e^{(n+1)u}\mathrm{d}u \right)&&\cr
+&=-\frac{1}{(n+1)^{2}}[e^{(n+1)u}]_{u\to-\infty}^{0}&&\cr
+&=-\frac{1}{(n+1)^{2}}. &&\cr
+\end{align*}
+$$
+c)
+On veut trouver le projeté orthogonal de $\ln$ sur $\mathrm{Vect}(1,t,t^{2})$.
+On a
+$$
+p(\ln)=x+yt+zt^{2}.
+$$
+On obtient donc
+$$
+\begin{cases}
+<\ln-p(\ln):1> =0 \\
+<\ln-p(\ln):t> =0 \\
+<\ln-p(\ln):t^{2}> =0.
+\end{cases}
+$$
+
+---
+### 36
+a)
+Non, si $\begin{pmatrix}x \\  y \\  z\end{pmatrix}$ est solution, alors $x+y+z=3=-2$.
+
+b)
+J'imagine qu'il faut en faire le projeté sur un sev  de quelque chose, mais je n'arrive pas à voir de quoi sur quoi. Je ne peux pas projeter sur quelques chose de particulier, vu que je suis paramétré par $X$, et non par quelque chose devant $B$
+
+c)
+à voir si je peux la faire sans la précédente
+
+
+---
+### New

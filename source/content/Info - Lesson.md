@@ -1,5 +1,4 @@
 
-
 [[Info - Lesson - 1]]
 [[Info - Lesson - 2]]
 [[Info - Lesson - 3]]
@@ -10,8 +9,5 @@
 [[Info - Lesson - 8]]
 [[Info - Lesson - 9]]
 [[Info - Lesson - 10]]
-
-
-
-
-
+[[Info - Lesson - 11]]
+[[Info - Lesson - 12]]

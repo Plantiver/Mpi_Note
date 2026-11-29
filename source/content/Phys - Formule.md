@@ -87,6 +87,15 @@ $$
 $$
 <!-- basicblock-end -->
 
+# O
+### Théorème de Malus
+<!-- basicblock-start -->
+Form. th de Malus::
+- Après un même nombre de réflexion ou réfraction, les rayons issus d'une même source sont orthogonaux aux surfaces d'onde.
+<!-- basicblock-end -->
+
+**Attention, ça ne marche pas après les diffractions.**
+
 # EM
 ### Equation de Maxwell-Gauss
 <!-- basicblock-start oid="ObsRdTxODgoTl4dT8oUNrCYA" -->

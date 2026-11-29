@@ -1,0 +1,4 @@
+---
+deck: info
+---
+# Déduction naturelle

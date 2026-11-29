@@ -97,16 +97,3 @@ $$
 $$
 On a donc, selon l'alignement de la Terre, de la Lune, et du Soleil, des effets qui se compensent ou se renforcent.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
