@@ -6,3 +6,5 @@
 - Peut-on considérer $[0;+\infty]$ comme un compact, et en déduire des choses?
 
 - Y a-t-il une formule pour les DL de suite?
+
+- Si $f_{n}\in \mathcal{C}^{0}_{(m)}(J)$ et $\sum f_{n}\underset{ CVS }{ \to }S$, alors $S\in \mathcal{C}^{0}_{(m)}(J)$ ?

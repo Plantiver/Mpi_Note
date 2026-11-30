@@ -2,8 +2,6 @@
 deck: math
 ---
 
-
-
 <!-- basicblock-start oid="Obs8ljm9V8lx9421H4Y9cJTS" -->
 Th. convergence dominée discret::
 - $\forall t\in J,\;f_{n}(t)\underset{ n }{ \to }l(t)\in \mathcal{C}^{0}_{(m)}(J)$
@@ -56,9 +54,9 @@ Th. Leibniz intégrale fort::
 - $\forall k\in[0,n],\;\forall x \in I,\;\frac{ \partial ^{k} f }{ \partial x^{k} }(x,\cdot)\in \mathcal{L}^{1}(J)$
 - $\forall(x,t)\in I\times J,\;|\frac{ \partial ^{n} f }{ \partial x^{n} }(x,t)|\leq\varphi(t)\in \mathcal{L}^{1}(J)$
 $$
-g:\begin{cases}
+\phantom{`}g:\begin{cases}
 I&\to \mathbb{K} \\
 x&\to \int_{J}f(x,t)dt
-\end{cases}\in \mathcal{C}^{1}(I)\text{ et }\forall k\in[0,n],\;g^{(k)}(x)=\int_{J}\frac{ \partial ^{k} f }{ \partial x^{k} } (x,t)\mathrm{d}t
+\end{cases}\in \mathcal{C}^{1}(I)\text{ et }\forall k\in[0,n],\;g^{(k)}(x)=\int_{J}\frac{ \partial ^{k} f }{ \partial x^{k} } (x,t)\mathrm{d}t\phantom{`}
 $$
 <!-- basicblock-end -->

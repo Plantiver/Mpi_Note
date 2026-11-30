@@ -173,29 +173,13 @@ De même...
 2. 
 Par un pont diviseur
 
+### 16
+1. 
+Bonne question
+2. 
+De même que [[Phys - Exemple - Objet dans un four]].
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### 17
 
 
 

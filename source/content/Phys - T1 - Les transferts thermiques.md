@@ -45,7 +45,7 @@ $$
 $$
 #todo correct this
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs35IJINpwnHTjjGm7eVn3k" -->
 Prop. variation de l'énergie interne d'une phase condensé idéale::
 $$
 \mathrm{d}U=\rho c\mathrm{d}T\mathrm{d}V.
@@ -86,7 +86,7 @@ $$
 \delta Q_{\text{échangée}}=\phi_{\text{th}}\mathrm{d}t.
 $$
 <!-- basicblock-end -->
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsaG91OaQpGHJBHPLd1g5gf" -->
 Def. flux thermique::
 $$
 \phi_{\text{th}}=\int_{S}\overrightarrow{j_{\text{th}}}\cdot \overrightarrow{\mathrm{d}S}.
@@ -179,7 +179,7 @@ On considère que la distribution de la chaleur ne varie plus, et qu'il n'y a pa
 - $\mathscr{P}_{V}=0$.
 
 L'équation de la chaleur devient
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsxc5Nn1igxYcoJaFqNWCue" -->
 Prop. équation de la chaleur en stationnaire sans source::
 $$
 \dot{\Delta}T=0
@@ -311,7 +311,7 @@ $$
 L'application numérique nous donne la loi de Wien vue plus haut.
 
 On admet que 98% de l'énergie est émise dans l'intervalle
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsLJrIhNZzhVYRdhMXmcsNL" -->
 Prop. intervalle de concentration de l'énergie émise::
 $$
 \left[ \frac{\lambda_{m}}{2};8\lambda_{m} \right].
@@ -336,7 +336,7 @@ $$
 
 ## 3 - Le modèle du corps noir
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsEQ0J32J7BkfH53J8MAHYz" -->
 Def. corps noir::
 - opaque
 - absorbeur totale d'énergie.
@@ -350,7 +350,7 @@ $$
 ...
 
 Dans ce cas, même si l'objet n'est pas à l'équilibre thermique avec son environnement, on a
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsB1qorDpz0w4KI6PycN6tv" -->
 Prop. flux surfacique émis d'un corps noir::
 $$
 \varphi_{e}=\sigma T^{4}.
@@ -364,9 +364,3 @@ En conséquence, la couleur d'un corps noir ne dépends que de sa température.
 
 > [!note]- Exemple - L'effet de serre
 > ![[Phys - Exemple - L'effet de Serre]]
-
-
-
-
-
-

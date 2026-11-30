@@ -1236,6 +1236,8 @@ $$
 $$
 Bon, malgré l'aide de mes camarades, je n'y arrive pas, je suis trop nulle.
 
+Okay, correction du Td, on voie en fait que la somme de la deuxième ligne est le produit scalaire usuel.
+
 Par contre, en admettant le résultat précédent,
 $$
 \begin{align*}
@@ -1253,6 +1255,53 @@ p(x)\in F\;\implies\;p(x)=\sum_{i=1}^{n} \alpha_{i}x_{i.}
 $$
 (ii)
 Bon, là ça commence à devenir un peu compliqué...
+Correction: 
+$$
+\begin{align*}
+\det G(x,x_{1},\dots,x_{p})&=\begin{vmatrix}
+<x:x > & <x: x_{1}> & \dots & (x: x_{p}) \\
+(x:x_{1}) & (x_{1}: x_{1}) & \dots & (x_{1} : x_{p}) \\
+\vdots \\
+(x_{p}: x) & (x_{p}: x_{1}) & \dots & (x_{p}: x_{p})
+\end{vmatrix}&&\cr
+&=\begin{vmatrix}
+(x: x-p(x)) & \star & \dots &  \star \\
+(x_{1}: x-p(x)) & \vdots &  & \vdots \\
+\vdots & \vdots &  & \vdots \\
+(x_{p}:x-p(x)) & \star & \dots & \star
+\end{vmatrix}&&\cr
+&=(x: x-p(x))\times \det G(x_{1},\dots,x_{p})&&\cr
+&=((x-p(x): x-p(x))+(p(x): x-p(x)))\times \det G&&\cr
+&=\|X-p(x)\|^{2}\det G.&&\cr
+\end{align*}
+$$
+
+---
+### 33
+a)
+Par l'exo du cours...
+b)
+Vu $P_{k}'\in \mathbb{R}_{k-1}[X]$, et $P_{k}\bot\mathbb{R}_{k-1}[X]$, le résultat.
+Okay, on a
+$$
+\begin{align*}
+<P_{k}: P_{k}'>&=0&&\cr
+0&=\int_{0}^{+\infty}P_{k}P_{k}'e^{-t}\mathrm{d}t&&\cr
+&=\left[ \frac{1}{2}P_{k}^{2}(t)e^{-t} \right]_{0}^{+\infty}+\int_{0}^{+\infty} \frac{1}{2}P_{k}^{2}(t)e^{-t}\mathrm{d}t &&\cr
+&=-\frac{1}{2}P_{k}^{2}(0)+\frac{1}{2}&&\cr
+P_{k}^{2}(0)&=1.&&\cr
+\end{align*}
+$$
+
+c)
+Si $<1:L> =0$, alors $1\in F$, donc $1(0)=0$, absurde.
+
+$$
+\mathscr{F}=(P_{k}-P_{0})_{k\in[1;n]}
+$$
+est une base de $F$, or $P_{0}=1$.
+
+#todo 
 
 ---
 ### 34
@@ -1266,12 +1315,15 @@ $$
 \forall P\in F,\;<P:v> =0
 $$
 Ainsi $v=1$ convient.
+Correc:
+Par définition, $F=1^{\bot}$.
 
 c)
 On va calculer le projeté de $X^{n}$ sur $\mathrm{Vect}(v)$.
 $$
-p(X^{n})=<v:X^{n}>v.
+p(X^{n})=\frac{<v:X^{n}>v}{\|v\|^{2}}.
 $$
+! J'avais oublié de diviser par la norme de $v$ au carré, donc le résultat suivant est faux !
 Ainsi
 $$
 \begin{align*}
@@ -1280,6 +1332,7 @@ d(X^{n},F)&=\|<v:X^{n}>v\|&&\cr
 &=|\sum_{k=0}^{n} a_{k}^{n}|\cdot n.&&\cr
 \end{align*}
 $$
+! C'est en fait $\frac{|\sum_{k=0}^{n}a_{k}^{n}|}{n}$. ! Ha non, c'est encore faux, c'est $\sqrt{ n+1 }$ en bas.
 
 ---
 ### 35
@@ -1335,9 +1388,65 @@ Non, si $\begin{pmatrix}x \\  y \\  z\end{pmatrix}$ est solution, alors $x+y+z=3
 
 b)
 J'imagine qu'il faut en faire le projeté sur un sev  de quelque chose, mais je n'arrive pas à voir de quoi sur quoi. Je ne peux pas projeter sur quelques chose de particulier, vu que je suis paramétré par $X$, et non par quelque chose devant $B$
+Correc:
+$$
+AX=p_{\mathrm{Im}A}(B)
+$$
+Licite car sev de dim finie.
 
 c)
-à voir si je peux la faire sans la précédente
+$$
+\mathrm{Im}A=\mathrm{Vect}(\begin{pmatrix}
+1 \\
+1 \\
+1
+\end{pmatrix},\begin{pmatrix}
+0 \\
+0 \\
+1
+\end{pmatrix})=\mathrm{Vect}(v_{1},v_{2})
+$$
+Prenons
+$$
+X=\begin{pmatrix}
+x \\
+y \\
+z
+\end{pmatrix}
+$$
+Alors
+$$
+p(B)=AX=\begin{pmatrix}
+x+y+z \\
+x+y+z \\
+2x+z
+\end{pmatrix}
+$$
+On a donc
+$$
+\begin{align*}
+\begin{cases}
+(B-p(B):v_{1})=0 \\
+(B-p(B):v_{2})=0
+\end{cases}&\iff \begin{cases}
+(B:v_{1})=(p(B):v_{1}) \\
+(B:v_{2})=(p(B):v_{2})
+\end{cases}&&\cr
+&\iff \begin{cases}
+4x+2y+3z=
+\end{cases}&&\cr
+\end{align*}
+$$
+
+Haaah, mais non, c'est pas ça que je dois faire
+$$
+\begin{align*}
+(B-AX:AY)&=0&&\cr
+(A^{T}B-A^{T}AX:Y)&=0&&\cr
+A^{T}B&=A^{T}AX.&&\cr
+\end{align*}
+$$
+
 
 
 ---

@@ -15,7 +15,7 @@ c=\lambda f
 $$
 Avec nos conditions de travaille, $f$ est très grand.
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs0PwRTyZ7PtTJLBkdEXYiX" -->
 Def. indice optique d'un milieu::
 $$
 n_{m}=\frac{c}{c_{m}}.
@@ -54,7 +54,7 @@ On définit l'éclairement (ou intensité lumineuse) $I$ comme la puissance surf
 Cet éclairement est proportionnel à $E^{2}(t,x)$.
 On peut négliger les aspects vectoriels de la lumière dans le cadre du modèle scalaire, dans lequel $E(t,x)\propto s(t,M)=a(M)\cos(\omega t+\varphi(M))$, la vibration lumineuse.
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs7EOvS9dcC3N9zcDWIvt9Y" -->
 Def. vibration lumineuse::
 $$
 s(t,M)=a(M)\cos(\omega t+\varphi(M)).
@@ -85,7 +85,7 @@ Alors, la phase en $M$ correspond à celle au point $S$
 $\varphi(M)=\varphi(S)-\omega \tau$
 
 On définit le chemin optique
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsQoEXiv88YAq3GN6BUTxpQ" -->
 Def. chemin optique::
 $$
 (SM)=\int_{\gamma}n\mathrm{d}l.
@@ -101,7 +101,7 @@ Dans un milieu homogène, $n$ est constant, donc
 $$
 \omega \tau=\frac{2\pi}{\lambda}nSM.
 $$
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsQOgw37ikPGhcc4rP7YeHi" -->
 Prop. différence de phase entre deux points::
 $$
 \varphi(M)=\varphi(S)-\frac{2\pi}{\lambda}(SM).
@@ -114,14 +114,14 @@ $(SM)$ est la distance parcourue par la lumière dans le vide pendant le temps d
 plaçons nous dans un milieu homogène
 En sphérique, et en planaire, calculs de la puissance...
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsuZcMdimOOvPOktgzJut4p" -->
 Prop. vibration lumineuse en sphérique::
 $$
 s=\frac{K}{r}\cos\left( \omega t+\varphi(S)-\frac{2\pi}{\lambda}(SM) \right).
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obssph2n89A6e3rrV6qv5gj2" -->
 Prop. vibration lumineuse d'une onde plane::
 $$
 s=a_{0}\cos\left( \omega t+\varphi(S)-\frac{2\pi}{\lambda}(SM) \right).
@@ -149,7 +149,7 @@ On peut faire la même chose dans l'autre sens.
 ## 4 - Le théorème de Malus
 
 Rappels sur l'optique géométrique:
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsox9MMiEkHRtUTK8K2cgOB" -->
 Def. modèle de l'optique géométrique::
 - En milieu homogène, les rayons se propagent en lignes droites
 - Les rayons sont indépendants
@@ -158,7 +158,7 @@ Def. modèle de l'optique géométrique::
 
 Des trois, la seule qui est fausse est la deuxième.
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsirw2TqSJOH3ZzLD4z1niA" -->
 Def. principe du retour inverse::
 - Si on inverse source et point d'observation, la lumière suit le même trajet.
 <!-- basicblock-end -->
@@ -185,7 +185,7 @@ Temps de réponse
 Aujourd'hui, il est impossible de distinguer les fréquences optiques, on observe uniquement une moyenne temporelle.
 
 Donc
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsPpntTJvTv87sqkzq4XoLp" -->
 Def. intensité lumineuse::
 $$
 I(M)=K<s^{2}(M,T)>

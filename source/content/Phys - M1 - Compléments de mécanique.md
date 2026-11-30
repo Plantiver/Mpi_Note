@@ -117,7 +117,7 @@ avec
 
 Pour simplifier l'expression de $\overrightarrow{v_{e}}$, on introduit $\overrightarrow{\Omega}$, le vecteur rotation, orienté selon l'axe de rotation, dirigé par la règle de la main droite, et de norme la vitesse de rotation.
 En exprimant les vecteurs $\dot{\overrightarrow{e_{x}}},\dot{\overrightarrow{e_{y}}},\dot{\overrightarrow{e_{z}}}$ dans la base $\overrightarrow{e_{i}},\overrightarrow{e_{j}},\overrightarrow{e_{k}}$, on obtient que dérivée ces vecteurs revient à faire un produit scalaire avec $\overrightarrow{\Omega}$. Ainsi
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsL6A9i1j1BTvvfhhNJXj8R" -->
 Prop. vitesse d'entrainement::
 $$
 \overrightarrow{v_{e}}=\frac{\mathrm{d}\overrightarrow{OO'}}{\mathrm{d}t}+\overrightarrow{\Omega}\wedge \overrightarrow{O'M}.
@@ -151,13 +151,13 @@ avec
 
 **Attention,** on remarque que l'accélération d'entrainement n'est pas la dérivée de la vitesse d'entrainement, de même que l'accélération relative n'est pas la dérivée de la vitesse relative.
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObshX4RLKFnkDa3V7sweSWuq" -->
 Prop. accélération d'entrainement::
 $$
 \overrightarrow{a_{e}}=\frac{\mathrm{d}^{2}\overrightarrow{OO'}}{\mathrm{d}t^{2}}+\dot{\overrightarrow{\Omega}}\wedge \overrightarrow{O'M}+\overrightarrow{\Omega}\wedge(\overrightarrow{\Omega}\wedge \overrightarrow{O'M}).
 $$
 <!-- basicblock-end -->
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsi5uiwBDp7aY5UxDwpsWWf" -->
 Prop. accélération de Coriolis::
 $$
 \overrightarrow{a_{c}}=2\overrightarrow{\Omega}\wedge \overrightarrow{v_{r}}.

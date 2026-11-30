@@ -11,10 +11,10 @@ $$
 <!-- basicblock-start oid="ObswpyZMV5Mf9p69R6uCUBcx" -->
 Def. Classe de régularité::
 $$
-f\in \mathcal{C}^{k}(D,E)\iff \begin{cases}
+\phantom{`}f\in \mathcal{C}^{k}(D,E)\iff \begin{cases}
 f\in \mathcal{D}^{k}(D,E) \cr
 f^{(k)}\in \mathcal{C}^{0}(D,E)
-\end{cases}
+\end{cases}\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -126,7 +126,7 @@ $$
 <!-- basicblock-start oid="ObsCpY7hl4ErfLFo1ageMwCQ" -->
 Prop. Majoration du reste intégral::
 $$
-\int_{a}^{x}\frac{f^{(p+1)}(t)}{p!}(x-t)^{p}\mathrm{d}t\leq\frac{|x-a|^{p+1}}{(p+1)!}\cdot max_{[a,x]}\|f^{(p+1)}\|.
+\phantom{`}\int_{a}^{x}\frac{f^{(p+1)}(t)}{p!}(x-t)^{p}\mathrm{d}t\leq\frac{|x-a|^{p+1}}{(p+1)!}\cdot max_{[a,x]}\|f^{(p+1)}\|.\phantom{`}
 $$
 <!-- basicblock-end -->
 

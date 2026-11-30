@@ -6,7 +6,7 @@ deck: phys
 Quand on fait de la mécanique, on définit notre système, le référentiel dans lequel on se place, et les coordonnées que l'on utilise.
 
 # Notion de référentiel
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs6KfMBfsDb5WDgsvAmgVyD" -->
 Def. référentiel::
 - Une base orthonormée de l'espace
 - Un point de référence

@@ -62,7 +62,7 @@ $$
 ### Loi de Planck
 #hp 
 Pour des raisons quantiques, on a la densité spectrale d'énergie en longueur d'onde
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsLTGBf0jzfjpUGOxxL88oZ" -->
 Form. Loi de Planck::
 $$
 w_{\lambda}=\frac{8\pi hc}{\lambda^{5}} \frac{1}{e^{hc/\lambda k_{B}T}-1}.
@@ -72,7 +72,7 @@ en $J\cdot m^{-4}$.
 
 ### Loi de Wien
 La couleur d'un corps est défini par le maximum d'émission.
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsH2g1FLJngasAgRiaGN2Jy" -->
 Form. loi de Wien::
 $$
 \lambda_{m}T\simeq3mm\cdot K.
@@ -80,7 +80,7 @@ $$
 <!-- basicblock-end -->
 
 ### Loi de Stefan
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsGGLP3O8UfuKXEnhg4GnuZ" -->
 Form. loi de Stefan::
 $$
 \varphi_{p}=\sigma T^{4}.
@@ -89,7 +89,7 @@ $$
 
 # O
 ### Théorème de Malus
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsLbq7oLcizGMRoF1Z2cOnB" -->
 Form. th de Malus::
 - Après un même nombre de réflexion ou réfraction, les rayons issus d'une même source sont orthogonaux aux surfaces d'onde.
 <!-- basicblock-end -->

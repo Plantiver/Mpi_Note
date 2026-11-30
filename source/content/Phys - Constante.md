@@ -18,7 +18,7 @@ $$
 <!-- basicblock-end -->
 
 ### Constante de Stefan-Boltzmann
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsSMQjKi8lmbk3MFrquQ5Eq" -->
 Val. constante de Stefan-Boltzmann::
 $$
 \sigma=5.67\cdot 10^{-8}W\cdot m^{-2}\cdot K^{-4}.
@@ -26,7 +26,7 @@ $$
 <!-- basicblock-end -->
 
 ### Vitesse de la lumière
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsNzcMon6oARzaDCnQD6EU2" -->
 Val. vitesse de la lumière dans le vide::
 $$
 c=299\;792\;458m\cdot s^{-1}.

@@ -145,20 +145,20 @@ $$
 
 Théorème d'inclusion de $\textbf{P}$ dans $\textbf{NP}$, je ne le mets pas par manque d'intérêt.
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsDkBZShI40rmKisUQbwVnj" -->
 Def. problème $\textbf{NP}$-dur::
 $$
 \forall \mathcal{P}'\in \textbf{NP},\;\mathcal{P}\leq_{\textbf{P}}\mathcal{P}'.
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsB6VTGc32GNk0SBcIEs4L4" -->
 Def. problème $\textbf{NP}$-complet::
 - $\mathcal{P}$ est $\textbf{NP}$-dur
 - $\mathcal{P}\in \textbf{NP}$.
 <!-- basicblock-end -->
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsc0bNQ2YqJTnWN5xZK4niq" -->
 Th. de Cook::
 $$
 \textbf{SAT}\in \textbf{NP}.
@@ -169,7 +169,7 @@ $$
 > ![[Info - Démo - FNC SAT dans NP]]
 
 #hp
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsV0hFb2J1itl4p9NXa89R6" -->
 Prop. exemple de problème $\textbf{NP}$-complet::
 - Existence d'un cycle hamiltonien dans un graphe
 - Voyageur de commerce

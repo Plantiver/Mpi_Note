@@ -23,21 +23,21 @@ $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsJqYic1upb8Sp5RXO84ZD8" -->
-Th. (Jensen) $f:I\to \mathbb{R}$ convexe::
+Th. Jensen::
 $$
 \phantom{`}(\lambda_{i})\text{ stochastiques}\;\implies\;f\left( \sum_{i=1}^{n}\lambda_{i}x_{i} \right)\leq \sum_{i=1}^{n}\lambda_{i}f(x_{i}).\phantom{`}
 $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsRFY85YA6MCp6Q349r5Skb" -->
-Th. (Trois pentes) $f:I\to \mathbb{R}$ convexe::
+Th. trois pentes::
 $$
 \forall(a,b,c)\in I^{3},\;(a<b<c)\;\implies\;\frac{f(b)-f(a)}{b-a}\leq \frac{f(c)-f(a)}{c-a}\leq \frac{f(c)-f(b)}{c-b}.
 $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsKqcInk3Bq9Mvyc1qtlaTn" -->
-Prop. convexité de $f\in D^{2}(I,\mathbb{R})$::
+Prop. convexité d'une fonction dérivables::
 - $f'$ croissante sur $I$
 - $f''\geq0$ sur $I$.
 <!-- basicblock-end -->
@@ -64,7 +64,7 @@ $$
 <!-- basicblock-start oid="ObsokbUBEwoNoTqP2QjJ9Lse" -->
 Def. distance associée à une norme::
 $$
-\forall(x,y)\in E^{2},\;\mathrm{d}(x,y)=\|x-y\|.
+\phantom{`}\mathrm{d}(x,y)=\|x-y\|.\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -341,7 +341,7 @@ $$
 <!-- basicblock-start oid="Obs3eCNMMvbTBGjWbM9xZscA" -->
 Prop. caractérisation séquentielle des fermés::
 $$
-\forall(x_{n})\in X^{\mathbb{N}},\;\left( x_{n}\underset{n}{\to}x\;\implies\;x \in X \right) .
+\phantom{`}\forall(x_{n})\in X^{\mathbb{N}},\;\left( x_{n}\underset{n}{\to}x\;\implies\;x \in X \right) .\phantom{`}
 $$
 <!-- basicblock-end -->
 

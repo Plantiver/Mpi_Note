@@ -12,7 +12,7 @@ $$
 <!-- basicblock-start oid="ObsNgzQhyOQ3Zmo5ptch8QIt" -->
 Def. fonction continue en un point::
 $$
-\forall(x_{n})\underset{ n }{ \to }x_{0}\;\implies\;f(x_{n})\underset{ n }{ \to }f(x_{0}).
+f(x)\underset{ x\to x_{0} }{ \to }f(x_{0}).
 $$
 <!-- basicblock-end -->
 
@@ -40,8 +40,8 @@ $$
 <!-- basicblock-start oid="Obsgmaai35BVboTgjhrWbqgf" -->
 Th. CS de continuité d'une application::
 - Lipschitzienne
-- Uniforme continuité
-- Les composantes sont polynomiales en les coordonnées.
+- Uniformément continue
+- De composantes polynomiales en les coordonnées.
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsHthdZrKQvOUMCnyeZTwTN" -->

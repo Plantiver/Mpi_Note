@@ -326,8 +326,8 @@ $$
 
 <!-- basicblock-start oid="ObsgLH5hWHhtyMZVvgtbLH2w" -->
 Prop. polynôme à coefficient réel::
-- Racines complexes deux à deux conjugués
-- Si $\mathrm{deg}P$ est impair,alors $P$ possède une racine réelle.
+- Racines complexes conjugués de même multiplicité
+- $\mathrm{deg}P\in2\mathbb{N}+1\;\implies\;\exists x \in \mathbb{R},\;P(x)=0$.
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsRBZNcNAJErSn6iutSLXsS" -->

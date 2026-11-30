@@ -13,7 +13,7 @@ Def. espace vectoriel::
 <!-- basicblock-start oid="ObslljoNKxihYjN6TnPeC63s" -->
 Def. famille libre::
 $$
-\forall(\lambda_{i})\in \mathbb{K}^{n},\;\sum_{k=1}^{n}\lambda_{k}f_{k}=0\;\implies\;(\lambda_{i})=0.
+\phantom{`}\sum_{k=1}^{n}\lambda_{k}f_{k}=0\;\implies\;(\lambda_{i})=0.\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -62,7 +62,7 @@ $$
 <!-- basicblock-start oid="ObslhuIs8G6zAPel5Oi4NjE7" -->
 Prop. matrice d'une application linéaire dans une base::
 $$
-\mathcal{Mat}_{\mathscr{B},\mathscr{B}'}(u)=\left( u(\mathscr{B}_{1}) \;\middle|\; \vdots \;\middle|\;u(\mathscr{B}_{n}) \right) .
+\phantom{`}\mathcal{Mat}_{\mathscr{B},\mathscr{B}'}(u)=\left( u(\mathscr{B}_{1}) \;\middle|\; \vdots \;\middle|\;u(\mathscr{B}_{n}) \right).\phantom{`}
 $$
 <!-- basicblock-end -->
 

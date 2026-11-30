@@ -18,7 +18,13 @@ $$
 T^{4}\simeq T_{e}^{4}\left( 1+4 \frac{\delta T}{T_{e}} \right).
 $$
 
-calcul de $\varphi$...
+Ainsi
+$$
+\begin{align*}
+\varphi_{r}&=\sigma T_{e}^{4}\left( 1+4 \frac{\delta T}{T_{e}}-1 \right)&&\cr
+&=\sigma T_{e}^{3}\cdot \delta T.&&\cr
+\end{align*}
+$$
 
 On retrouve une loi du type "conducto-convectif" avec $h=4\sigma T_{e}^{3}$.
-Ce sera très souvent négligeable devant les flux conducto-convectif réel..
+Ce sera très souvent négligeable devant les flux conducto-convectif réel...

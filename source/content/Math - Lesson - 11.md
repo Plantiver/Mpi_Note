@@ -111,24 +111,24 @@ $$
 <!-- basicblock-start oid="ObstWPj7LkqFVaJlJk9B5wO5" -->
 Th. sommation par paquet::
 $$
-\bigsqcup I_{n}=I,\;\begin{cases}
+\begin{cases}
 p_{n}=\sum_{i\in I_{n}}a_{i}<+\infty \\
 S=\sum_{n\in \mathbb{N}}p_{n}<+\infty
-\end{cases}\;\implies\;\sum_{i\in I}a_{i}=S.
+\end{cases}\;\implies\;\sum_{i\in \bigsqcup I_{n}}a_{i}=S.
 $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsCPB8osxC5I1BAbAezfwcD" -->
 Th. de Fubini::
 $$
-\begin{cases}
+\phantom{`}\begin{cases}
 p_{n}=\sum_{m\in \mathbb{N}}|a_{n,m}|<+\infty \\
 \sum_{n\in \mathbb{N}}p_{n}<+\infty
-\end{cases}\;\implies\;\sum_{n\in \mathbb{N}}\sum_{m\in \mathbb{N}}a_{n,m}=\sum_{m\in \mathbb{N}}\sum_{n\in \mathbb{N}}a_{n,m}.
+\end{cases}\;\implies\;\sum_{n\in \mathbb{N}}\sum_{m\in \mathbb{N}}a_{n,m}=\sum_{m\in \mathbb{N}}\sum_{n\in \mathbb{N}}a_{n,m}.\phantom{`}
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsoUEUocTTaGvGa0CYz3Kli" -->
 Th. produit de série::
 $$
 \begin{cases}

@@ -4,7 +4,7 @@ deck: math
 <!-- basicblock-start oid="ObsGgxMSf8GjH1eI52SDzKJt" -->
 Th. formule cœur (matrice)::
 $$
-[A\times B]_{i,j}=\sum_{k=1}^{p}[A]_{i,k}[B]_{k,j}.
+\phantom{`}[A\times B]_{i,j}=\sum_{k=1}^{p}[A]_{i,k}[B]_{k,j}.\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -68,7 +68,7 @@ Prop. trace::
 <!-- basicblock-start oid="Obsf89X12W1JPwSAakDcf0Ac" -->
 Def. determinant d'une matrice::
 $$
-\det A=\sum_{\sigma \in \mathfrak{S}_{n}}\varepsilon(\sigma)\prod_{i=1}^{n}a_{i,\sigma(i)}
+\phantom{`}\det A=\sum_{\sigma \in \mathfrak{S}_{n}}\varepsilon(\sigma)\prod_{i=1}^{n}a_{i,\sigma(i)}\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -151,11 +151,11 @@ Rajout de la stabilité des espaces propres, par le chapitre 4.
 <!-- basicblock-start oid="ObsoQPtaevHSQuQpTr0evyom" -->
 Th. stabilité déduite des applications commutantes::
 $$
-u\circ v=v\circ u\;\implies\;\begin{cases}
+\phantom{`}u\circ v=v\circ u\;\implies\;\begin{cases}
 v(\mathrm{Ker}u)\subset\mathrm{Ker}u \\
 v(\mathrm{Im}u)\subset\mathrm{Im}u \\
 v(E_{\lambda}(u))\subset E_{\lambda}(u)
-\end{cases}
+\end{cases}\phantom{`}
 $$
 <!-- basicblock-end -->
 

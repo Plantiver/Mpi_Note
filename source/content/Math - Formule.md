@@ -69,7 +69,7 @@ Form. fonctions usuelles et leur tangente::
 <!-- basicblock-end -->
 
 # Identité remarquable
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsK4zCDKDcp23EyjmH7lYdU" -->
 Form. identité remarquable d'une norme euclidienne::
 - $\|x\pm y\|=\|x\|+\|y\|\pm2<x;y>$
 - $\|x\|^{2}-\|y\|^{2}=<x+y;x-y>$
@@ -77,7 +77,7 @@ Form. identité remarquable d'une norme euclidienne::
 <!-- basicblock-end -->
 
 #hp 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsTi7kP0duI5ldfn78HK7Uy" -->
 Form. identité des parallélogrammes::
 $$
 \|x+y\|^{2}+\|x-y\|^{2}=2(\|x\|^{2}+\|y\|^{2}).

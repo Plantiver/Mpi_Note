@@ -191,10 +191,21 @@ Donc $FNC-SAT$ se réduit polynomialement en $COL$, donc $COL$ est $\textbf{NP}$
 ---
 
 ## 14
-en prenant une coloration sur les arrêtes?
 
-Mon objectif est de résoudre $kCOL$ avec $(k+1)COL$, et de le réduire de manière polynomiale.
+Mon objectif est de résoudre $kCOL$ avec $(k+1)COL$, et de le réduire de manière polynomiale. On raisonne ensuite par récurrence, l'initialisation provenant de la question précédente.
 
-Si je prends $G=(S,A)$ un graphe, 
+Soit $C_{k}$ l'algorithme qui résout le problème de $k-$coloration d'un graphe.
 
+On introduit $tr$ qui a un graphe $G=(S,A)$ associe le même graphe avec un sommet supplémentaire, et $|S|$ arrêtes le reliant à tout les autres sommets du graphe. On notera $G'=tr(G)$ et $s$ ce sommet ajouté.
+$tr$ est polynomiale en la taille de son entrée.
+
+On implémente $C_{k}$ par $C_{k+1}\circ tr$.
+Démonstration de la correction:
+$$
+\begin{align*}
+G'\in C_{k+1}^{+}&\iff \exists c'\text{ une coloration de }G'&&\cr
+&\iff \exists c\text{ une coloration de }G&&\cr
+&\iff G\in C_{k}^{+}.&&\cr
+\end{align*}
+$$
 
