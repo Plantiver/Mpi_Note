@@ -84,9 +84,9 @@ Prop. determinant d'une matrice::
 Prop. déterminant d'une matrice diagonale par bloc::
 $$
 \det \begin{pmatrix}
-A_{1} & * & \dots & * \\
-0 & A_{2} & \ddots & \vdots \\
-\vdots & \ddots & \ddots & * \\
+A_{1} & * & \dots & * \cr
+0 & A_{2} & \ddots & \vdots \cr
+\vdots & \ddots & \ddots & * \cr
 0 & \dots & 0 & A_{p}
 \end{pmatrix}=\prod_{k=1}^{p}\det A_{k}.
 $$

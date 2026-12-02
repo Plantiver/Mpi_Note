@@ -146,10 +146,3 @@ $$
 
 
 
-<!-- basicblock-start oid="ObsRwqwvCqnHgDU2yjtY37un" -->
-Form. de Stirling::
-$$
-n! \sim \sqrt{ 2\pi n }\left( \frac{n}{e} \right)^{n}.
-$$
-<!-- basicblock-end -->
-

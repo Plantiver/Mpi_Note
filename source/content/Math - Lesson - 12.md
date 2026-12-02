@@ -52,7 +52,7 @@ $$
 <!-- basicblock-start oid="ObsUZbfStoNBJ5qOBtuDNCI6" -->
 Prop. égalité de Minkowski::
 $$
-\|x+y\|=\|x\|+\|y\|\iff \exists\lambda \in \mathbb{R}_{+},\;x=\lambda y\text{ ou }y=\lambda x.
+\phantom{`}\|x+y\|=\|x\|+\|y\|\iff x\text{ et }y\text{ sont colinéaire}.\phantom{`}
 $$
 <!-- basicblock-end -->
 

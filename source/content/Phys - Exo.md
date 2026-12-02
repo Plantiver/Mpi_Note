@@ -181,6 +181,11 @@ De même que [[Phys - Exemple - Objet dans un four]].
 
 ### 17
 
+# Optique
 
-
+### 18 - Principe du moindre temps
+1)
+On retrouve la 3eme loi de Snell-Descartes.
+2)
+Alors là???
 

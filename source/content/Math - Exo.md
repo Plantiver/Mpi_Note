@@ -1450,4 +1450,136 @@ $$
 
 
 ---
-### New
+
+# [[Math - Lesson - 13|Chapitre 13]]
+
+### 1
+a)
+Par somme géométrique
+$$\phantom{`}
+g(x)= \frac{1}{1+x}.
+\phantom{`}$$
+b)
+$$\phantom{`}
+g_{n}(x)=\frac{1-(-x)^{n+1}}{1+x}
+\phantom{`}$$
+Donc
+$$\phantom{`}
+|g_{n}(x)-g(x)|=\frac{(-x)^{n+1}}{1+x}
+\phantom{`}$$
+En $x=\frac{1}{\ln(n+1)}$:
+$$\phantom{`}
+\Delta g=\frac{e^{-1}}{1+\frac{1}{\ln(n+1)}}\to e^{-1}\not=0.
+\phantom{`}$$
+Donc, pas de CVU, laissez moi dorm
+---
+
+### 3
+a)
+La fonction est bien définie car
+$$\phantom{`}
+0\leq\frac{x(1-x)}{n}\leq1-x.
+\phantom{`}$$
+b)
+$$\phantom{`}
+(f_{n})\underset{ CVS }{ \to }f.
+\phantom{`}$$
+Notons 
+$$
+\varepsilon=\frac{x(1-x)}{n}.
+$$
+Ainsi, par continuité de $f$
+$$\phantom{`}
+\exists \eta>0,\;|x-y|\leq\varepsilon \;\implies\;|f(x)-f(y)|\leq \eta.
+\phantom{`}$$
+Ainsi, ça fonctionne (la CVU).
+(Il faut vraiment que je dorme)
+
+---
+
+### 13
+a)
+
+Soit $(f_{n})$ et $(g_{n})$ qui CVU respectivement vers $f$ et $g$.
+Alors:
+- $(f_{n}+g_{n})\underset{ CVU }{ \to }f+g$.
+- $(f_{n}g_{n})\underset{ CVU }{ \to }fg$.
+- $\left( \frac{1}{f_{n}} \right)\underset{ CVU }{ \to } \frac{1}{f}$ si les $f_{n}$ et $f$ ne s'annulent.
+Par continuité de l'addition, de la multiplication, et de $\cdot^{-1}$, on a la CVS.
+Ensuite, montrons que l'on peut rendre leur différences aussi petites que voulue.
+Soit $\varepsilon>0$, tq $\forall n\geq n_{0},\;|f_{n}-f|\leq\varepsilon$ et $\forall n\geq n_{1},\;|g_{n}-g|\leq\varepsilon$.
+
+Pour le premier cas, pour $max(n_{1},n_{0})$ convient.
+Pour le deuxième:
+$$
+\begin{align*}
+g-\varepsilon&\leq g_{n_{1}}&\leq g+\varepsilon&\cr
+(g-\varepsilon)(f-\varepsilon)&\leq g_{n_{1}}f_{n_{0}}&\leq (g+\varepsilon)(f+\varepsilon)&\cr
+gf-\varepsilon(f+g)+\varepsilon^{2}&\leq g_{n_{1}}f_{n_{0}}&\leq gf+\varepsilon(g+f)+\varepsilon^{2}&\cr
+|g_{n_{1}}f_{n_{0}}-gf|&\leq \varepsilon|g+f|+\varepsilon^{2}&&\cr
+\end{align*}
+$$
+En prenant $\alpha=\varepsilon sup_{I}|f+g|+\varepsilon^{2}$, On obtient le résultat souhaité.
+Cela fonctionne pour $f\geq 0$, on raisonne de même pour $f\leq 0$, et on recouvre notre espace de définition.
+
+Pour le troisième:
+$$
+\begin{align*}
+|\frac{1}{f}-\frac{1}{f_{n}}|&=|\frac{f_{n}-f}{ff_{n}}|&&\cr
+&=\frac{\varepsilon}{|ff_{n}|}&&\cr
+\end{align*}
+$$
+Or, par la même méthode que le deuxième,
+$$\phantom{`}
+f(f-\varepsilon)\leq ff_{n}\leq f(f+\varepsilon).
+\phantom{`}$$
+Ou l'inverse, donc
+$$\phantom{`}
+|ff_{n}|\leq |fmax(f+\varepsilon,f-\varepsilon)|.
+\phantom{`}$$
+Okay, c'est pas le bon sens. En plus c'est pas très précis.
+Je recommence:
+$$\phantom{`}
+|f|min(|f-\varepsilon|,|f+\varepsilon|)\leq|ff_{n}|
+\phantom{`}$$
+Donc
+$$\phantom{`}
+\frac{1}{|ff_{n}|}\leq \frac{1}{|f|min(|f-\varepsilon|,|f+\varepsilon|)}.
+\phantom{`}$$
+Ainsi, en prenant
+$$\phantom{`}
+\alpha=\frac{\varepsilon}{inf_{I}(|f|min(|f-\varepsilon|,|f+\varepsilon|))}.
+\phantom{`}$$
+On obtient ce que l'on veut.
+
+On en déduit immédiatement le résultat souhaité.
+Okay, je viens de regarder en ligne, ce que je fait n'est pas autorisé, il faut borner les fonctions pour le produit, et minorer la valeur absolue par une valeur strictement positive pour l'inverse.
+
+Soit $n$ tq $\|f-f_{n}\|\leq\varepsilon$, alors
+$$
+\begin{align*}
+| \frac{f}{1+f^{2}}-\frac{f_{n}}{1+f_{n}^{2}}|&\leq|f+f_{n}^{2}f-f_{n}-f_{n}f^{2}|&&\cr
+&\leq|f-f_{n}|+|f_{n}^{2}f-f_{n}f^{2}|&&\cr
+&\leq\varepsilon+&&\cr
+\end{align*}$$
+
+$$
+\begin{align*}
+|f-f_{n}|&\leq\varepsilon &&\cr
+\varepsilon^{3}&\geq&&\cr
+\end{align*}$$
+
+b)
+Prenons $I=[10;20]$ et 
+$$\phantom{`}
+f_{n}: x\to x^{n}.
+\phantom{`}$$
+Alors
+$$\phantom{`}
+\left( \frac{f_{n}}{1+f_{n}^{2}} \right)\text{ CVU sur }I
+\phantom{`}$$
+Mais $(f_{n})$ ne converge même pas simplement.
+
+
+---
+

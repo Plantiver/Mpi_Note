@@ -82,13 +82,6 @@ $$
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start oid="ObsLmHZqUzHWpNeVmx9rIyzi" -->
-Def. norme associée à un produit scalaire::
-$$
-\forall x \in E,\;\|x\|=\sqrt{ <x|x> }.
-$$
-<!-- basicblock-end -->
-
 <!-- basicblock-start oid="Obsu5YAyRNzHOcWuWK5QIAo2" -->
 Def. partie Bornée::
 $$
@@ -248,7 +241,7 @@ $$
 Bon, une suite qui converge a une unique valeur d'adhérence... Cela découle directement du fait que toute suite extraite tend vers cette limite, et donc il n'y a que cette valeur d'adhérence.
 
 <!-- basicblock-start oid="ObsPtOOFdmPAzGHC53fE09R3" -->
-Th. caractérisation epsilonesque de valeur d'adhérence::
+Th. caractérisation epsilonesque de valeur d'adhérence d'une suite::
 $$
 \forall\varepsilon>0,\;\forall n_{0}\in \mathbb{N},\;\exists n\geq n_{0},\;u_{n}\in B(a,\varepsilon).
 $$

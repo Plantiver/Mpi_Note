@@ -14,8 +14,8 @@ module.exports = async (params) => {
     const lineContent = editor.getLine(lineNum);
 
     // Define your custom tags here
-    const topTag = "$$";
-    const bottomTag = "$$";
+    const topTag = "$$\\phantom{`}";
+    const bottomTag = "\\phantom{`}$$";
 
     // Replace the current line with the top tag, original line, and bottom tag
     const newText = `${topTag}\n${lineContent}\n${bottomTag}`;

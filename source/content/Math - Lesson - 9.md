@@ -32,7 +32,7 @@ $$
 <!-- basicblock-start oid="ObsPRX57eSdurpvBSp1b7Y6f" -->
 Def. espace de Lebesgue::
 $$
-\mathcal{L}^{p}=\mathrm{Set}\left(  f,\;\|f\|_{p}\in[0;+\infty[  \right).
+\phantom{`}\mathcal{L}^{p}=\mathrm{Set}\left(  f,\;\|f\|_{p}\in\mathbb{R}_{+}  \right).\phantom{`}
 $$
 <!-- basicblock-end -->
 

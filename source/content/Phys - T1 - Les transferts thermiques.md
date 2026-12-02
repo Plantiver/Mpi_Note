@@ -70,12 +70,11 @@ On écrit dans ce cas
 <!-- basicblock-start oid="Obsm9UxbWIjv1v3uWgbc63QS" -->
 Def. chaleur produite par une puissance::
 $$
-\delta Q_{\text{produit}}=\mathscr{P}_{V}\mathrm{d}V\mathrm{d}T
+\delta Q_{\text{produit}}=\mathscr{P}_{V}\mathrm{d}V\mathrm{d}t
 $$
 <!-- basicblock-end -->
 avec
 - $\mathscr{P}_{V}$ la puissance volumique produite, en $W\cdot m^{-3}$.
-
 
 On définit la chaleur échangée à travers une surface comme l'intégrale du flux de chaleur au cour du temps. Ce flux thermique peut être décrit comme le flux d'un vecteur densité à travers cette surface, on l'appelle le vecteur densité de chaleur.
 On peut distinguer dans la chaleur échangée la chaleur entrante dans la surface, et la chaleur sortante, l'un compté positivement et l'autre négativement.

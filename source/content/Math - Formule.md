@@ -86,3 +86,10 @@ $$
 
 
 
+<!-- basicblock-start oid="ObsRwqwvCqnHgDU2yjtY37un" -->
+Form. de Stirling::
+$$
+n! \sim \frac{n^{n}}{e^{n}}\sqrt{ 2\pi n }.
+$$
+<!-- basicblock-end -->
+

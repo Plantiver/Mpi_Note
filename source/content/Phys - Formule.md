@@ -88,6 +88,28 @@ $$
 <!-- basicblock-end -->
 
 # O
+### Loi de Snell-Descartes 1
+<!-- basicblock-start -->
+Form. loi de Snell-Descartes 1::
+- Plan d'incidence: $P_{i}=(O,\overrightarrow{r_{i} },\overrightarrow{n})$
+- $\overrightarrow{r_{r}}\in P_{i}$
+- $\overrightarrow{r_{r'} }\in P_{i}$.
+<!-- basicblock-end -->
+### Loi de Snell-Descartes 2
+<!-- basicblock-start -->
+Form. loi de Snell-Descartes 2::
+$$\phantom{`}
+\alpha_{r'}=\alpha_{i}.
+\phantom{`}$$
+<!-- basicblock-end -->
+### Loi de Snell-Descartes 3
+<!-- basicblock-start -->
+Form. loi de Snell-Descartes 3::
+$$\phantom{`}
+n_{1}\sin\alpha_{i}=n_{2}\sin\alpha_{r}
+\phantom{`}$$
+<!-- basicblock-end -->
+
 ### Théorème de Malus
 <!-- basicblock-start oid="ObsLbq7oLcizGMRoF1Z2cOnB" -->
 Form. th de Malus::

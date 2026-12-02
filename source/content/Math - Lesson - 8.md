@@ -2,14 +2,14 @@
 deck: math
 ---
 <!-- basicblock-start oid="ObsYfhEobN4Qy0jEqmr7QR3Q" -->
-Def. Dérivabilité en un point::
+Def. dérivabilité en un point::
 $$
 f(x_{0}+h)=f(x_{0})+L(h)+o(h).
 $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObswpyZMV5Mf9p69R6uCUBcx" -->
-Def. Classe de régularité::
+Def. classe de régularité::
 $$
 \phantom{`}f\in \mathcal{C}^{k}(D,E)\iff \begin{cases}
 f\in \mathcal{D}^{k}(D,E) \cr
@@ -19,7 +19,7 @@ $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsV2hvhRdulkONFpdSuIa4s" -->
-Prop. Structures des classes de régularités::
+Prop. structures des classes de régularités::
 - $\mathcal{C}^{k}(D,E)$ est un $\mathbb{K}$-EV
 - $\mathcal{C}^{k}(D)$ est une $\mathbb{K}$-Algèbre.
 <!-- basicblock-end -->
@@ -124,9 +124,9 @@ $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsCpY7hl4ErfLFo1ageMwCQ" -->
-Prop. Majoration du reste intégral::
+Prop. majoration du reste intégral::
 $$
-\phantom{`}\int_{a}^{x}\frac{f^{(p+1)}(t)}{p!}(x-t)^{p}\mathrm{d}t\leq\frac{|x-a|^{p+1}}{(p+1)!}\cdot max_{[a,x]}\|f^{(p+1)}\|.\phantom{`}
+\phantom{`}\int_{a}^{x}\frac{f^{(p+1)}(t)}{p!}(x-t)^{p}\mathrm{d}t\leq\frac{|x-a|^{p+1} }{(p+1)!}\cdot max_{[a,x]}\|f^{(p+1)}\|.\phantom{`}
 $$
 <!-- basicblock-end -->
 
