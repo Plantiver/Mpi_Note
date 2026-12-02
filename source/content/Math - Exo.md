@@ -1301,7 +1301,7 @@ $$
 $$
 est une base de $F$, or $P_{0}=1$.
 
-#todo 
+#todo Finir ça demain. J'en ai marre, je n'ai jamais le temps de réviser.
 
 ---
 ### 34
@@ -1471,7 +1471,8 @@ En $x=\frac{1}{\ln(n+1)}$:
 $$\phantom{`}
 \Delta g=\frac{e^{-1}}{1+\frac{1}{\ln(n+1)}}\to e^{-1}\not=0.
 \phantom{`}$$
-Donc, pas de CVU, laissez moi dorm
+Donc, pas de CVU, laissez moi dormir
+
 ---
 
 ### 3
