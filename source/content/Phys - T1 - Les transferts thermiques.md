@@ -244,6 +244,16 @@ On définit alors:
 - $\varphi_{p}=\varphi_{r}+\varphi_{e}$, le flux surfacique partant
 - $\varphi_{R}=\varphi_{p}+\varphi_{i}=\varphi_{e}-\varphi_{a}$, le flux surfacique radiatif
 
+<!-- basicblock-start -->
+Def. flux surfacique thermique à connaitre::
+- $\varphi_{r}$, le flux surfacique réfléchi
+- $\varphi_{a}$, le flux surfacique absorbé
+- $\varphi_{e}$, le flux surfacique émis
+- $\varphi_{i}=\varphi_{r}+\varphi_{a}$, le flux surfacique incident
+- $\varphi_{p}=\varphi_{r}+\varphi_{e}$, le flux surfacique partant
+- $\varphi_{R}=\varphi_{p}+\varphi_{i}=\varphi_{e}-\varphi_{a}$, le flux surfacique radiatif
+<!-- basicblock-end -->
+
 ## 2 - Le rayonnement d'équilibre
 
 ![[Phys - Formule#Loi de Planck]]

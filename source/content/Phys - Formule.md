@@ -118,6 +118,14 @@ Form. th de Malus::
 
 **Attention, ça ne marche pas après les diffractions.**
 
+### Formule de Fresnel
+<!-- basicblock-start -->
+Form. de Fresnel::
+$$\phantom{`}
+I=I_{1}+I_{2}+2\sqrt{ I_{1}I_{2} }\cos\left( \frac{2\pi}{\lambda}\delta \right).
+\phantom{`}$$
+<!-- basicblock-end -->
+
 # EM
 ### Equation de Maxwell-Gauss
 <!-- basicblock-start oid="ObsRdTxODgoTl4dT8oUNrCYA" -->

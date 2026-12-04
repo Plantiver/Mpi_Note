@@ -1301,8 +1301,6 @@ $$
 $$
 est une base de $F$, or $P_{0}=1$.
 
-#todo Finir ça demain. J'en ai marre, je n'ai jamais le temps de réviser.
-
 ---
 ### 34
 a)
@@ -1465,13 +1463,14 @@ g_{n}(x)=\frac{1-(-x)^{n+1}}{1+x}
 \phantom{`}$$
 Donc
 $$\phantom{`}
-|g_{n}(x)-g(x)|=\frac{(-x)^{n+1}}{1+x}
+|g_{n}(x)-g(x)|=\frac{x^{n+1}}{1+x}
 \phantom{`}$$
-En $x=\frac{1}{\ln(n+1)}$:
+En $x\to1^{-}$:
 $$\phantom{`}
-\Delta g=\frac{e^{-1}}{1+\frac{1}{\ln(n+1)}}\to e^{-1}\not=0.
+\Delta g\geq \frac{1}{2}\not\to0.
 \phantom{`}$$
-Donc, pas de CVU, laissez moi dormir
+Donc, pas de CVU, laissez moi dormir.
+Ha non, c'est faux. On passe par une double limite. Ou alors, j'ai corrigé, ça fonctionne.
 
 ---
 
@@ -1495,6 +1494,9 @@ $$\phantom{`}
 \phantom{`}$$
 Ainsi, ça fonctionne (la CVU).
 (Il faut vraiment que je dorme)
+
+Okay, question, maintenant à tête reposée, est-ce que ça marche vraiment?
+Je crois que j'ai pas pris le bon critère.
 
 ---
 
@@ -1583,4 +1585,76 @@ Mais $(f_{n})$ ne converge même pas simplement.
 
 
 ---
+
+### 36
+a)
+
+$$\phantom{`}
+(f_{n})\underset{ CVS }{ \to }0\text{ sur }\mathbb{R}_{+}\text{ par CC.}
+\phantom{`}$$
+Montrons la convergence uniforme:
+$$\phantom{`}
+|f_{n}(x)|\leq \frac{1}{n!}\times \overbrace{ x^{n}e^{-x} }^{ \theta(x) }
+\phantom{`}$$
+Or 
+$$\phantom{`}
+\theta'(x)=(nx^{n-1}-x^{n})e^{-x}
+\phantom{`}$$
+Donc
+$$\phantom{`}
+\begin{cases}
+\theta\nearrow\text{ sur }[0;n] \\
+\theta\searrow\text{ sur }[n;+\infty[.
+\end{cases}
+\phantom{`}$$
+
+ainsi
+$$
+\begin{align*}
+\|f_{n}\|_{\infty}&\leq \frac{n^{n}}{n!}e^{-n}&&\cr
+&\sim \frac{1}{\sqrt{ 2\pi n }}&&\cr
+&\to0.&&\cr
+\end{align*}
+$$
+Donc $f_{n}\underset{ CVU }{ \to }0$.
+
+b)
+(i)
+Soit $t\in \mathbb{R}_{+}$:
+$$\phantom{`}
+\sum_{n\geq0}f_{n}(t)=e^{-x}\sum_{n\geq 0}\frac{x^{n}}{n!}\underset{n}{\to}e^{-x}e^{x}=1. 
+\phantom{`}$$
+Donc CVS sur $\mathbb{R}_{+}$.
+(ii)
+Soit $[a;b]\subset \mathbb{R}_{+}^{\star}$:
+
+Tentons une CVN:
+Pour $n>b$:
+$$\phantom{`}
+|f_{n}|=\frac{e^{-x}x^{n}}{n!}\leq \frac{e^{-b}b^{n}}{n!}\in l^{1}(\mathbb{N}).
+\phantom{`}$$
+Donc CVU sur $[a;b]$
+(iii)
+CVN sur $\mathbb{R}_{+}$ ?
+Non, car
+$$\phantom{`}
+sup_{\mathbb{R}_{+}}|f_{n}|=\frac{n^{n}}{n!}e^{-n}\sim \frac{1}{\sqrt{ 2\pi n }}
+\phantom{`}$$
+Donc, pas de CVN sur $\mathbb{R}_{+}$.
+(iv)
+$$\phantom{`}
+\sup_{x \in \mathbb{R}_{+}}\|\sum_{k\geq n+} \frac{x^{k}}{k!}e^{-x}\|
+\phantom{`}$$
+S'il y avait CVU, par un TDL en $+\infty$:
+$$\phantom{`}
+\sum \lim_{ x \to +\infty } \frac{x^{k}}{k!}e^{-x}=1
+\phantom{`}$$
+Donc
+$$\phantom{`}
+0=1.
+\phantom{`}$$
+Bon, c'est bien absurde.
+
+### New
+
 

@@ -124,7 +124,10 @@ $$
 \begin{cases}
 f_{n}(t)\underset{ t\to a }{ \to }l_{n}\in E \\
 \left( \sum f_{n} \right)\underset{ CVU }{ \to } S(t)
-\end{cases}\;\implies\;\lim_{ t \to a }\sum l(t)=\sum l_{n}. 
+\end{cases}\;\implies\;\begin{cases}
+\sum l_{n}\text{ CV}\\
+\lim_{ t \to a }\sum l(t)=\sum l_{n}
+\end{cases}
 $$
 <!-- basicblock-end -->
 

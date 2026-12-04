@@ -83,7 +83,7 @@ $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="Obsu5YAyRNzHOcWuWK5QIAo2" -->
-Def. partie Bornée::
+Def. partie bornée::
 $$
 \exists M\in \mathbb{R},\;\forall x \in X,\;\|x\|\leq M.
 $$
@@ -199,12 +199,13 @@ $$
 
 <!-- basicblock-start oid="ObsBs3fIqP88ti7gylt8KWE3" -->
 Th. des points fixes::
-$$
+$$\phantom{`}
 \begin{cases}
 f\in \mathcal{C}^{0}(\mathbb{R}) \\
-u_{n+1}=f(u_{n})
-\end{cases}\;\implies\;\left( u_{n}\underset{n}{\to}l\;\implies\;l=f(l) \right). 
-$$
+u_{n+1}=f(u_{n}) \\
+u_{n}\underset{n}{\to}l
+\end{cases}\;\implies\;l=f(l).
+\phantom{`}$$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObsTaTQpqsZ5qyyUHWoLGpTm" -->
@@ -227,7 +228,7 @@ $$
 <!-- basicblock-start oid="ObsI5CjOGnxF5anraErSXfuv" -->
 Prop. comportement d'une suite extraite de suite convergente::
 $$
-u_{n}\underset{n}{\to}l\in \bar{\mathbb{R}}\;\implies\;u_{\varphi(n)}\underset{n}{\to}l.
+u_{n}\underset{n}{\to}l\in \bar{\mathbb{R} }\;\implies\;u_{\varphi(n)}\underset{n}{\to}l.
 $$
 <!-- basicblock-end -->
 

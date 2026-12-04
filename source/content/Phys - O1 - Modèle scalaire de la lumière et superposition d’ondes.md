@@ -201,5 +201,194 @@ $$
 <s^{2}> =\frac{1}{2}\underline{s}\underline{s}^{\star}.
 $$
 
+# II - Émetteurs de lumière et superposition d'ondes
+## 1 - Les sources de lumières
+
+On distingues deux types de sources:
+- Les sources primaires: thermique (corps noir), spectrale, laser
+- Les sources secondaires, qui ne font que réfléchir la lumière
+
+<!-- basicblock-start -->
+Def. types de sources primaires::
+- Thermique (corps noir)
+- Spectrale
+- Laser
+<!-- basicblock-end -->
+
+Joli schema sur la longueur des spectres sources d'émission.
+On retient
+<!-- basicblock-start -->
+Prop. ordre des largeurs de spectres des sources d'émissions::
+$$\phantom{`}
+\Delta\lambda_{thermique}>\Delta\lambda_{spectral}>\Delta\lambda_{laser}.
+\phantom{`}$$
+<!-- basicblock-end -->
+
+On se placera dans un modèle théorique, dans lequel les sources sont parfaitement monochromatique.
+
+### Modèle des trains d'ondes
+
+La lumière possède des propriétés d'onde et de corpuscule.
+On appelle photon ces particules.
+<!-- basicblock-start -->
+Prop. photon::
+- De masse nulle
+- De célérité $c$
+- D'énergie $h\nu$.
+<!-- basicblock-end -->
+
+Le processus d'émission des photons a une durée caractéristique
+$$\phantom{`}
+\tau \sim 10^{-6}-10^{-9}s.
+\phantom{`}$$
+C'est un phénomène quantique, à voir plus tard.
+
+Chaque photon va être décrit par un train d'onde
+$$\phantom{`}
+s_{\text{train d'onde}}=a_{0}\cos(\omega t+\varphi_{0})
+\phantom{`}$$
+sur une durée $\tau$.
+Par la mécanique quantique, $\varphi_{0}$ est totalement aléatoire.
+
+Une onde lumineuse est composée de beaucoup de photons émis en permanence.
+
+## 2 - Superposition d'ondes lumineuses
+
+Prenons 2 ondes
+$$
+\begin{align*}
+s_{1}(t)&a_{1}\cos(\omega_{1}t+\varphi_{1}(t))&&\cr
+s_{2}(t)&a_{2}\cos(\omega_{2}t+\varphi_{2}(t)).&&\cr
+\end{align*}
+$$
+Plaçons un point $M$, et observons ce qu'il reçoit.
+
+$$
+\begin{align*}
+s_{1}(t,M)&=a_{1}\cos\left( \omega_{1}t+\varphi_{1}(t)-\frac{2\pi}{\lambda_{1}} (S_{1}M)\right)&&\cr
+s_{2}(t,M)&=a_{2}\cos\left( \omega_{2}t+\varphi_{2}(t)-\frac{2\pi}{\lambda_{2}} (S_{2}M)\right)&&\cr
+\end{align*}
+$$
+
+Au point $M$, on mesure l'intensité lumineuse
+$$
+\begin{align*}
+I(M)&<s^{2}>&&\cr
+&=<(s_{1}+s_{2})^{2}>&&\cr
+&=<s_{1}^{2}>+<s_{2}^{2}>+2<s_{1}s_{2}>&&\cr
+\end{align*}
+$$
+On obtient un terme d'interférences en plus.
+
+**Rq:** En mécanique, on observe juste onde1+onde2, parce qu'on peut observer l'onde directement.
+
+Étudions ce terme d'interférences
+$$
+\begin{align*}
+<s_{1}s_{2}>&=<a_{1}a_{2}\cos\left( \omega_{1}t+\varphi_{1}(t)-\frac{2\pi}{\lambda_{1}} (S_{1}M)\right)\cos\left( \omega_{2}t+\varphi_{2}(t)-\frac{2\pi}{\lambda_{2}} (S_{2}M)\right)>&&\cr
+&=\frac{a_{1}a_{2}}{2}\left[<\cos\left( (\omega_{1}+\omega_{2})t++\varphi_{1}(t)+\varphi_{2}(t)-2\pi\left( \frac{(S_{1}M)}{\lambda_{1}}+\frac{(S_{2}M)}{\lambda_{2}} \right) \right) >+<\cos\left( (\omega_{1}+\omega_{2})t++\varphi_{1}(t)+\varphi_{2}(t)-2\pi\left( \frac{(S_{1}M)}{\lambda_{1}}+\frac{(S_{2}M)}{\lambda_{2}} \right) \right) >\right]&&\cr
+\end{align*}
+$$
+Le premier terme est nul car valeurs moyenne d'un cosinus.
+Le deuxième est nul de même sauf si $\omega_{1}=\omega_{2}$ et $\varphi_{1}(t)=\varphi_{2}(t)$.
+Dans ce cas, on obtient simplement
+$$\phantom{`}
+<s_{1}s_{2}>=\frac{1}{2}a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right).
+\phantom{`}$$
+Mais les conditions sont particulièrement restrictives, pour obtenir $\varphi_{1}=\varphi_{2}$, on a besoin que les ondes soient issues de la même source.
+Dans ce cas, on parle de rayons lumineux **Cohérents**.
+
+Quand deux rayons sont non cohérent, on n'a pas d'interférence, et
+$$\phantom{`}
+I(M)=I_{1}(M)+I_{2}(M).
+\phantom{`}$$
+
+<!-- basicblock-start -->
+Th. termes d'interférence de deux rayons::
+$$\phantom{`}
+\frac{1}{2}a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right).
+\phantom{`}$$
+<!-- basicblock-end -->
+
+## 3 - Interférences à deux ondes
+
+Soient 2 sources cohérentes.
+- La phase aléatoire n'aura plus de conséquence, on la prends nulle.
+- $\omega_{1}=\omega_{2}$ et $\lambda_{1}=\lambda_{2}$
+
+On peut donc écrire directement
+$$
+\begin{align*}
+s_{1}(t)&=a_{1}\cos\left( \omega t-\frac{2\pi}{\lambda}(S_{1}M) \right)&&\cr
+s_{2}(t)&=a_{2}\cos\left( \omega t-\frac{2\pi}{\lambda}(S_{2}M) \right)&&\cr
+\end{align*}
+$$
+Donc, en passant en complexe
+$$
+\begin{align*}
+\underline{s_{1}}&=a_{1}e^{-j \frac{2\pi}\lambda(S_{1}M)}e^{j\omega t}&&\cr
+\underline{s_{2}}&=a_{2}e^{-j \frac{2\pi}\lambda(S_{2}M)}e^{j\omega t}&&\cr
+\end{align*}
+$$
+On a alors
+$$
+\begin{align*}
+I(M)&=\frac{1}{2}\underline{s}\underline{s}^{\star}&&\cr
+&=\frac{1}{2}\left[ \left( a_{1}e^{-j \frac{2\pi}\lambda(S_{1}M)}+a_{2}e^{-j \frac{2\pi}\lambda(S_{2}M)} \right)e^{j\omega t} \right]\cdot \left[ \left( a_{1}e^{j \frac{2\pi}\lambda(S_{1}M)}+a_{2}e^{j \frac{2\pi}\lambda(S_{2}M)} \right)e^{-j\omega t} \right]  &&\cr
+&=\frac{1}{2}\left[ a_{1}^{2}+a_{2}^{2}+a_{1}a_{2}\left( e^{-j \frac{2\pi}{\lambda}((S_{1}M)-(S_{2}M))}+e^{-j \frac{2\pi}{\lambda}((S_{2}M)-(S_{1}M))} \right) \right] &&\cr
+&=\frac{1}{2}\left[ a_{1}^{2}+a_{2}^{2}+a_{1}a_{2}\left( e^{-j \frac{2\pi}{\lambda}\delta}+e^{j \frac{2\pi}{\lambda}\delta} \right) \right] &&\cr
+&=\frac{1}{2}\left[ a_{1}^{2}+a_{2}^{2}+2a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right) \right] &&\cr
+&=\underbrace{ \frac{1}{2}a_{1}^{2} }_{ I_{1} }+\underbrace{ \frac{1}{2}a_{2}^{2} }_{ I_{2} }+2\sqrt{ I_{1}I_{2} }\cos\left( \frac{2\pi}{\lambda}\delta \right).&&\cr
+\end{align*}
+$$
+avec $\delta=(S_{2}M)-(S_{1}M)$, choisi positif pour simplifier les calculs (sans importance car dans un cosinus).
+
+C'est
+![[Phys - Formule#Formule de Fresnel]]
+
+**Cas particulier:**
+Si $a_{1}=a_{2}:=a_{0}$, on a
+$$\phantom{`}
+I=2I_{0}\left( 1+\cos\left( \frac{2\pi}{\lambda}\delta \right) \right).
+\phantom{`}$$
+
+**Interférence constructives:**
+$\Delta\varphi=0$, donc $\delta=k\delta ,\;k\in \mathbb{Z}$.
+Les signaux sont en phases, les ondes s'additionnent, on obtient
+$$\phantom{`}
+I=4I_{0}.
+\phantom{`}$$
+**Interférence destructive:**
+$\Delta\varphi=\pi$, donc $\delta=\left( k+\frac{1}{2} \right)\lambda ,\;k\in \mathbb{Z}$.
+Les signaux sont déphasés, les ondes se soustraient, on obtient
+$$\phantom{`}
+I=0.
+\phantom{`}$$
+
+On définit l'ordre d'interférence
+<!-- basicblock-start -->
+Def. ordre d'interférence::
+$$\phantom{`}
+p=\frac{\delta}{\lambda}.
+\phantom{`}$$
+<!-- basicblock-end -->
+
+Ainsi que la fonction de contraste
+<!-- basicblock-start -->
+Def. fonction de contraste::
+$$\phantom{`}
+C=\frac{I_{max}-I_{min}}{I_{max}+I_{min}}.
+\phantom{`}$$
+<!-- basicblock-end -->
+
+Avec deux sources de puissances respectives $I_{1}$ et $I_{2}$
+$$\phantom{`}
+C=\frac{2\sqrt{ I_{1}I_{2} }}{I_{1}+I_{2}}
+\phantom{`}$$
+
+## 4 - Exemple du réseau de fentes rectilignes parallèles
+
+> [!note]- Exemple - Réseau de fentes rectilignes parallèles
+> ![[Phys - Exemple - Réseau de fentes rectilignes parallèles]]
 
 
