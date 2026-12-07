@@ -244,7 +244,7 @@ On définit alors:
 - $\varphi_{p}=\varphi_{r}+\varphi_{e}$, le flux surfacique partant
 - $\varphi_{R}=\varphi_{p}+\varphi_{i}=\varphi_{e}-\varphi_{a}$, le flux surfacique radiatif
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs2cweTTgX7WpV4CcbbDBgE" -->
 Def. flux surfacique thermique à connaitre::
 - $\varphi_{r}$, le flux surfacique réfléchi
 - $\varphi_{a}$, le flux surfacique absorbé

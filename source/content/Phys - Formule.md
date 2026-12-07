@@ -89,21 +89,21 @@ $$
 
 # O
 ### Loi de Snell-Descartes 1
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsz8XS9thKURMmxcHvXot5E" -->
 Form. loi de Snell-Descartes 1::
 - Plan d'incidence: $P_{i}=(O,\overrightarrow{r_{i} },\overrightarrow{n})$
 - $\overrightarrow{r_{r}}\in P_{i}$
 - $\overrightarrow{r_{r'} }\in P_{i}$.
 <!-- basicblock-end -->
 ### Loi de Snell-Descartes 2
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsi1ulPb5OMKJcACgFdrNbU" -->
 Form. loi de Snell-Descartes 2::
 $$\phantom{`}
 \alpha_{r'}=\alpha_{i}.
 \phantom{`}$$
 <!-- basicblock-end -->
 ### Loi de Snell-Descartes 3
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs5JQA19oRgyMXCSNmFCDFy" -->
 Form. loi de Snell-Descartes 3::
 $$\phantom{`}
 n_{1}\sin\alpha_{i}=n_{2}\sin\alpha_{r}
@@ -119,7 +119,7 @@ Form. th de Malus::
 **Attention, ça ne marche pas après les diffractions.**
 
 ### Formule de Fresnel
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs8ZBvDPaNAXbTMFCYNx9HB" -->
 Form. de Fresnel::
 $$\phantom{`}
 I=I_{1}+I_{2}+2\sqrt{ I_{1}I_{2} }\cos\left( \frac{2\pi}{\lambda}\delta \right).

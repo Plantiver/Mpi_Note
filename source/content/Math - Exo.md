@@ -1655,6 +1655,221 @@ $$\phantom{`}
 \phantom{`}$$
 Bon, c'est bien absurde.
 
+### 43
+$$\phantom{`}
+f_{n}: x\to(x^{2}+1) \frac{ne^{x}+xe^{-x}}{n+x}.
+\phantom{`}$$
+a)
+Montrons que
+$$\phantom{`}
+f_{n}\underset{ CVU }{ \to }f: x\to (x^{2}+1)e^{x}
+\phantom{`}$$
+sur $[0;1]$.
+
+$$
+\begin{align*}
+|f(x)-f_{n}(x)|&=(x^{2}+1)e^{x}\left( 1-\frac{n+xe^{-2x}}{n+x} \right)&&\cr
+&\leq 2e \frac{x}{n+x}(1-e^{-2x})&&\cr
+&\leq \frac{2e}{n}&&\cr
+\end{align*}
+$$
+donc le sup est majoré et tend vers 0.
+D'où la CVU sur $[0;1]$.
+
+b)
+
+Ainsi, par théorème d'interversion uniforme sur un segment, vu la continuité...
+$$\phantom{`}
+\lim_{ n \to +\infty } \int_{0}^{1}f_{n}(t)\mathrm{d}t=\int_{0}^{1}f(t)\mathrm{d}t=\dots
+\phantom{`}$$
+
+---
+### 44
+Soit
+$$\phantom{`}
+a_{n}=\sum_{k=0}^{n} \frac{(-1)^{k}}{k+1}.
+\phantom{`}$$
+a)
+Alors
+$$\phantom{`}
+a_{n}=\sum_{k=1}^{n+1} \frac{(-1)^{k+1}}{k}
+\phantom{`}$$
+Par référence, $(a_{n})$ CV.
+b)
+$$\phantom{`}
+\lim_{ n \to +\infty } \sum_{k=0}^{n} \int_{0}^{1}(-t)^{k}\mathrm{d}t=\lim_{ n \to +\infty }\sum_{k=0}^{n} \left[ -\frac{(-t)^{k+1}}{k+1} \right]_{0}^{1}=\lim_{ n \to +\infty }  a_{n.}
+\phantom{`}$$
+Or, soit
+$$\phantom{`}
+f_{n}:t\to(-t)^{n}.
+\phantom{`}$$
+On a alors
+$$\phantom{`}
+\sum f_{n}\text{ CVU}_{]0;1[}
+\phantom{`}$$
+par CVN
+$$\phantom{`}
+\sum\sup_{]0;1[}\left| f_{n} \right| =\sum
+\phantom{`}$$
+Ben non en fait... Bon, je sais pas, j'ai mal à la tête...
+
+c)
+Vu $a_{n}\to C$, alors $a_{n}$ est bornée.
+Soit $x \in \mathbb{R}$, alors
+$$\phantom{`}
+\sum_{n=0}^{+\infty} \left| a_{n} \frac{x^{n}}{n!} \right| \leq Me^{x}.
+\phantom{`}$$
+d)
+Soit $[a;b]\subset \mathbb{R}$, alors par CVN, donc CVU, on obtient la continuité. on généralise à $\mathbb{R}$.
+e)
+(i)
+$$\phantom{`}
+\theta(x)=x^{n}e^{-x}\;\implies\;\theta'(x)=\dots
+\phantom{`}$$
+
+
+---
+
+### 49
+a)
+Soit $t\in \mathbb{R}_{+}^{\star}$, alors
+$$\phantom{`}
+|f_{n}(t)|\leq \frac{1}{n^{2}}\times \frac{1}{(n-1)!}\in l^{1}(\mathbb{N}^{\star})
+\phantom{`}$$
+Donc
+$$\phantom{`}
+\sum f_{n}\text{ CVS sur }\mathbb{R}_{+}^{\star}.
+\phantom{`}$$
+b)
+- $\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{1}(\mathbb{R}_{+}^{\star})$ et $f_{n}'(t):t\to \frac{(-1)^{n+1}}{n!(t+n)^{2}}$
+- $\sum f_{n}$ CVS sur $\mathbb{R}_{+}^{\star}$ par a)
+- Montrons la CVU sur $\mathbb{R}_{+}^{\star}$ de $\sum f_{n}'$, par CVN:
+$$
+\begin{align*}
+|f_{n}(t)|&= \frac{1}{n!(t+n)^{2}}&&\cr
+&\leq \frac{1}{n^{2}}\times \frac{1}{n!}\in l^{1}(\mathbb{N}^{\star})&&\cr
+\end{align*}
+$$
+donc le sup est majorée et sommable, donc on a le résultat voulue.
+
+Ainsi, $S$ est (définie et) $\mathcal{C}^{1}(\mathbb{R}_{+}^{\star})$.
+
+c)
+$$
+\begin{align*}
+tS(t)-S(t+1)&=\sum_{n=0}^{+\infty} \frac{t(-1)^{n}}{n!(t+n)}-\sum_{n=1}^{+\infty} \frac{(-1)^{n+1}}{(n-1)!(t+n)}&&\cr
+&=1+\sum_{n=1}^{+\infty} \frac{(-1)^{n}(t+n)}{n!(t+n)}&&\cr
+&=1+\sum_{n=1}^{+\infty} \frac{(-1)^{n}}{n!}&&\cr
+&=1+e^{-1}-1&&\cr
+&=\frac{1}{e}.&&\cr
+\end{align*}
+$$
+d)
+Ainsi, en 0, on a $+\infty$ comme limite.
+...
+
+
+---
+
+### 61
+a)
+Soit $x \in\left[ 0; \frac{\pi}{2} \right]$
+$$\phantom{`}
+\sin x\cos ^{n}x\underset{n}{\to}0.
+\phantom{`}$$
+Mq que l'on a convergence uniforme sur $]0; \frac{\pi}{2}]$:
+On obtient que le sup est atteint pour $x=\mathrm{atan}\left( \frac{1}{\sqrt{ n }} \right)$
+or $\cos \circ\mathrm{atan}(x)=\frac{1}{\sqrt{ 1+x^{2} }}$
+et $\sin \circ\mathrm{atan}(x)=\frac{x}{\sqrt{ 1+x }}$
+donc
+$$\phantom{`}
+\sup_{\left] 0; \frac{\pi}{2} \right]}|f_{n}|=f_{n}(x_{m})=\frac{1}{\sqrt{ n }}\times\frac{1}{\sqrt{ 1+\frac{1}{ n } }}\times \left( \frac{1}{\sqrt{ 1+ \frac{1}{n}}} \right)^{n}= \frac{1}{\sqrt{ n+1 }}\left( \frac{\sqrt{ n }}{\sqrt{ n+1 }} \right) ^{n}=\frac{\sqrt{ n }^{n}}{\sqrt{ n+1 }^{n+1}}
+\phantom{`}$$
+ça tend bien vers 0.
+
+b)
+Soit $x \in\left[ 0; \frac{\pi}{2} \right]$:
+$$\phantom{`}
+\sum f_{n}(x)=\begin{cases}
+\frac{\sin(x)}{1-\cos x}&\text{si }x>0 \\
+0&\text{sinon}
+\end{cases}
+\phantom{`}$$
+
+c)
+Par TDL en 0.
+
+---
+
+### 62
+
+a)
+Supposons $\sum f_{n}\underset{ CVU }{ \to }S$ sur A.
+Alors
+$$
+\begin{align*}
+|f_{n}(t)|&=|\sum_{k\geq n+1}f_{n}(t)-\sum_{k\geq n}f_{n}(t)|&&\cr
+&\leq|\sum_{k\geq n+1}f_{n}(t)|+|\sum_{k\geq n}f_{n}(t)|&&\cr
+&\leq \sup_{t\in A}|\sum_{k\geq n+1}f_{n}(t)|+\sup_{t\in A}|\sum_{k\geq n}f_{n}(t)|&&\cr
+\end{align*}$$
+
+$$\phantom{`}
+\sup_{t\in A}|f_{n}(t)|\leq\sup_{t\in A}|\sum_{k\geq n+1}f_{n}(t)|+\sup_{t\in A}|\sum_{k\geq n}f_{n}(t)|\underset{n}{\to}0
+\phantom{`}$$
+On a une majoration uniforme en $t$, on passe au sup, et ça tends vers 0.
+Donc $f_{n}\underset{ CVU_{A} }{ \to }0$.
+
+b)
+
+Montrons la CVS:
+Soit $x \in \mathbb{R}_{+}$ fixée, alors
+
+$$\phantom{`}
+|f_{n}(x)|= \frac{1}{n^{2}}\times \underbrace{ n^{3}x^{2}e^{-x\sqrt{ n }} }_{ \underset{n}{\to}0 }\in l^{1}(\mathbb{N}^{\star}).
+\phantom{`}$$
+Donc CVS.
+
+ça ne converge pas uniformément par $(f_{n})$ qui ne converge pas uniformément vers 0 à cause de $x=\frac{1}{\sqrt{ n }}$.
+
+---
+
+### 63
+a)
+Soit
+$$\phantom{`}
+g_{n}:t\to  \frac{e^{-nt^{2}}}{n^{2}+1}\in \mathcal{C}^{1}(\mathbb{R}_{+}^{\star})
+\phantom{`}$$
+- $g_{n}':t\to-\frac{2nte^{-nt^{2}}}{n^{2}+1}$
+- CVS de g_n:
+$$\phantom{`}
+|g_{n}(t)|\leq \frac{1}{n^{2}+1}\in l^{1}(\mathbb{N})
+\phantom{`}$$
+- CVU par CVN
+En dérivant, on obtient que le sup de |g_n'| est atteint en $t=\frac{1}{2n}$, et vaut donc
+$$\phantom{`}
+\sup_{t\in \mathbb{R}_{+}^{\star}}|g_{n}'(t)|=-g_{n}\left( \frac{1}{2n} \right)=\frac{e^{-1/4n}}{n^{2}+1}\in l^{1}(\mathbb{N}).
+\phantom{`}$$
+donc, par CVN, on a CVU sur $\mathbb{R}_{+}^{\star}$.
+
+b)
+hein? de quoi?
+
+c)
+Par Fubini positif, on peut intervertir l'intégrale et la somme, quitte à ce que ça vale $+\infty$. On a la CVU sur $\mathbb{R}$ par parité des $g_{n}$.
+
+$$
+\begin{align*}
+\int_{\mathbb{R}}f(t)\mathrm{d}t&=\sum_{k=1}^{+\infty} \frac{1}{k^{2}+1}\underbrace{ \int_{R}e^{-kt^{2}}\mathrm{d}t }_{ I_{k} }&&\cr
+\end{align*}
+$$
+Par changement de variable $u=\sqrt{ k }t$, $\mathrm{d}u=\sqrt{ k }\mathrm{d}t$
+$$\phantom{`}
+I_{k}=\frac{1}{\sqrt{ k }}\int_{\mathbb{R}}e^{-u^{2}}\mathrm{d}u=\sqrt{ \frac{\pi}{k} }
+\phantom{`}$$
+Ainsi, on obtient bien que c'est intégrable, par calcul direct.
+
+---
+
 ### New
 
 

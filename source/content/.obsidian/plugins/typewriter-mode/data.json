@@ -56,7 +56,7 @@
     "isOnlyMaintainTypewriterOffsetWhenReachedEnabled": false,
     "isTypewriterOnlyUseCommandsEnabled": false,
     "isTypewriterScrollEnabled": true,
-    "typewriterOffset": 0.5
+    "typewriterOffset": 0.3
   },
   "writingFocus": {
     "doesWritingFocusShowHeader": false,

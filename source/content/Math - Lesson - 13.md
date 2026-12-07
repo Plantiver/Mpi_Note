@@ -30,15 +30,7 @@ $$
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start oid="Obsnl59i3uWBEmCwmyqcE4d4" -->
-Th. double limite::
-$$
-\begin{cases}
-f_{n}(t)\underset{ t\to a }{ \to }l_{n}\in E \\
-(f_{n}(t))\underset{ CVU }{ \to } l(t)
-\end{cases}\;\implies\;\lim_{ n } l_{n}=\lim_{ t \to a }l(t). 
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. double limite]]
 
 <!-- basicblock-start oid="Obs5YpqOoM9uVANHlkHXEcTD" -->
 Th. continuité par CVU::
@@ -60,15 +52,7 @@ $$
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start oid="ObsXOuzUjZGcldRpclgjSgr2" -->
-Th. interversion limite intégrale::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{0}([a,b]) \\
-(f_{n})\underset{ CVU }{ \to }f
-\end{cases}\;\implies\;\lim_{ n } \int_{a}^{b}f_{n}=\int_{a}^{b}f.
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Intégrale/Limite sur un segment]]
 
 <!-- basicblock-start oid="Obs1ExX396q6mCSVNL4ojms0" -->
 Th. CVU des classes de régularité::

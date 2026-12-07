@@ -208,7 +208,7 @@ On distingues deux types de sources:
 - Les sources primaires: thermique (corps noir), spectrale, laser
 - Les sources secondaires, qui ne font que réfléchir la lumière
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsnsXqhRBbbfrnuAT4qmHUb" -->
 Def. types de sources primaires::
 - Thermique (corps noir)
 - Spectrale
@@ -217,7 +217,7 @@ Def. types de sources primaires::
 
 Joli schema sur la longueur des spectres sources d'émission.
 On retient
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsTMJoGLszQOOgNC0TN2VrP" -->
 Prop. ordre des largeurs de spectres des sources d'émissions::
 $$\phantom{`}
 \Delta\lambda_{thermique}>\Delta\lambda_{spectral}>\Delta\lambda_{laser}.
@@ -230,7 +230,7 @@ On se placera dans un modèle théorique, dans lequel les sources sont parfaitem
 
 La lumière possède des propriétés d'onde et de corpuscule.
 On appelle photon ces particules.
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsoblk42cUZKdM2OxpTBMfQ" -->
 Prop. photon::
 - De masse nulle
 - De célérité $c$
@@ -303,7 +303,7 @@ $$\phantom{`}
 I(M)=I_{1}(M)+I_{2}(M).
 \phantom{`}$$
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsRRxZrS9yKUYpzK6LIP15N" -->
 Th. termes d'interférence de deux rayons::
 $$\phantom{`}
 \frac{1}{2}a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right).
@@ -366,7 +366,7 @@ I=0.
 \phantom{`}$$
 
 On définit l'ordre d'interférence
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsCSFbHnY6AO90rl8tXz4Sn" -->
 Def. ordre d'interférence::
 $$\phantom{`}
 p=\frac{\delta}{\lambda}.
@@ -374,7 +374,7 @@ p=\frac{\delta}{\lambda}.
 <!-- basicblock-end -->
 
 Ainsi que la fonction de contraste
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsTNpp5ZLD2AjhdSERQcyry" -->
 Def. fonction de contraste::
 $$\phantom{`}
 C=\frac{I_{max}-I_{min}}{I_{max}+I_{min}}.

@@ -12,15 +12,7 @@ l\in \mathcal{L}^{1}(J)\text{ et }\lim_{ n \to +\infty } \int_{J}f_{n}(t)\mathrm
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start oid="ObsnyYz9yLQprE3ovX6SB3tW" -->
-Th. convergence dominée::
-- $\forall t\in J,\;f(x,t)\underset{ x\to a }{ \to }l(t)$
-- $\forall x \in I,\;f(x,\cdot)\in \mathcal{C}^{0}_{m}(J)$
-- $\forall (x,t)\in I\times J,\;|f(x,t)|\leq\varphi(t)\in \mathcal{L}^{1}(J)$
-$$
-l\in \mathcal{L}^{1}(J)\text{ et }\lim_{ x \to a } \int_{J}f(x,t)\mathrm{d}t=\int_{J}l(t)\mathrm{d}t.
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. Intégrale/Limite convergence dominée]]
 
 <!-- basicblock-start oid="ObsOJjqEPV2fv5f1qlleR0p8" -->
 Th. continuité sous l'intégrale::
