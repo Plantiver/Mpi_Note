@@ -187,33 +187,50 @@ La gestion des ressources est ma principale problématique. Que suis-je censée 
 
 ---
 
+Okay, let's go réduire les possibilités de mon Os, ce sera beaucoup plus facile à programmer, et pas plus restreignant sur les tests que je veux réaliser.
+Je ne vais ainsi faire qu'un simple maestro qui ne gérera quasiment rien, et sera à peine suffisant pour faire tourner des programmes dans le terminal. (Here we go, zeal).
+Je pense que j'abandonne le rust, et passe au C, ce sera beaucoup plus simple pour la gestion de toutes les structures, sans rajouter beaucoup de problèmes sur la gestion de la mémoire, ou la récupération depuis le bootloader.
+Aucun système de privilège, pas de gestion de sécurité, un seul programme qui accède à l'écran, et il se trouve dans le maestro. Je limite au maximum ce qu'il y a à faire. Sans doute pas de système de fichier, même si ce serait sans doute l'une des choses les plus pratiques.
+
+J'abandonne également tout espoir d'analyse de graphe de contrôle, ou de multi retour entre les systèmes. Le partage de ressources entre process n'est plus une priorité.
+
+Mon travail, c'est juste de prendre des fichiers elf, stocker tout les systèmes qu'il y a dedans, et voir quand est-ce qu'ils sont appelées. S'il le sont, on a juste à leur passer les ressources dont ils ont besoins, les faire s'exécuter dessus, et récupérer ce qui est retourné.
+
+Je dois faire le split entre le kernel, qui s'occupe juste, sans réfléchir, d'exécuter les systèmes avec les bonnes ressources au bon moment, et le maestro, qui choisit quelle système le kernel peut exécuter, et quel ressource quel système peut accéder.
+Ici, on veut juste un maestro qui stocke toute les ressources nécessaires pour les process, et est capable d'en register de nouveaux, ce sera déjà pas mal.
+
+Le kernel doit:
+- Se lancer et initialiser tout ce dont il a besoin
+- Initialiser le maestro, avec un premier système
+- Transformer les interrupts en Event
+- Répondre aux Events du maestro
+- Ordonnancer les systèmes.
+
+Le maestro doit:
+- En s'initialisant, créer les ressources dont il a besoin
+- Quand demandé, ajouter un process, ou un enlever un
+- Accorder les ressources à ceux qui les demandes X (pas ici, tout le monde a accès à tout).
+- Gérer les permissions X
+
+Ainsi, on réduit de beaucoup ce qu'il y a à implémenter.
+Je vais donc faire cela uniquement sous x86, en C, et faire au plus simple, réduire le code. Je sépare donc en quatre partie, la librairie des systèmes, qui définit ce qu'est un event, une ressource, et autre. Ensuite, le kernel, qui contient tout ce qu'il faut pour le lancer depuis le bootloader. Ensuite, le maestro, qui contient le système, et en particulier ce qu'il faut pour interagir avec le kernel. Enfin, une librairie d'interaction entre le kernel et le maestro, afin qu'ils puissent savoir quand un message est destiné de l'un à l'autre.
+
+Il faut que je construise ces librairies, et que je les organise bien.
 
 
+En plus de tout cela, il me faut quelque chose pour transformer du code C en système. Je verrais ça plus tard, quand j'aurais quelque chose qui se lance.
 
 
+Okay, il faut que je décide de la manière dont tout interagit, je crois que je vais faire ça sur papier, ce sera plus facile.
 
 
+---
 
+Okay, je vais faire mon propre filesystem, donc j'ai besoin de mettre tout ça au bon endroit.
+Je met limine et mon kernel dans une première partition, puis dans mon initialisation de mon kernel, j'irais récupérer le maestro sur le disk.
+J'ai juste à dire que c'est un maestro à travers un composant, puis chercher tout les process avec ça, puis l'ajouter au process.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Okay, I need to create a lib for the filesystem, and then to create a kernel module that 
 
 
 

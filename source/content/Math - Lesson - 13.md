@@ -2,26 +2,9 @@
 deck: math
 ---
 
-<!-- basicblock-start oid="ObsdNZyJB8O8lijFV2l3w4cX" -->
-Def. convergence simple::
-$$
-\forall t\in \mathcal{D}_{com},\;(f_{n}(t))\underset{n}{\to}\varphi(t).
-$$
-<!-- basicblock-end -->
+![[Math - Établir une convergence#Convergence simple pour une suite]]
 
-<!-- basicblock-start oid="Obsq04QSr9tVqGEj1z7GgOsl" -->
-Def. convergence uniforme::
-$$
-\mathrm{sup}_{D}\|f-f_{n}\|\underset{n}{\to}0.
-$$
-<!-- basicblock-end -->
-
-<!-- basicblock-start oid="Obsr4PiqFBgpiRZ2slxsR1oO" -->
-Prop. CS de CVS::
-$$
-\text{CVU}\;\implies\;\text{CVS}.
-$$
-<!-- basicblock-end -->
+![[Math - Établir une convergence#Convergence uniforme pour une suite]]
 
 <!-- basicblock-start oid="ObsUc7gnOsdoTCjy5YFmzHmq" -->
 Prop. caractérisation epsilonesque de la convergence uniforme::
@@ -32,15 +15,7 @@ $$
 
 ![[Math - Interversion#Th. double limite]]
 
-<!-- basicblock-start oid="Obs5YpqOoM9uVANHlkHXEcTD" -->
-Th. continuité par CVU::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{0}(D) \\
-(f_{n})\underset{ CVU }{ \to }f
-\end{cases}\;\implies\;f\in \mathcal{C}^{0}(D).
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. continuité par CVU]]
 
 <!-- basicblock-start oid="ObsS0ZfOIpLlXuYDtjm7ZhpV" -->
 Th. intégration de CVU::
@@ -52,43 +27,17 @@ $$
 $$
 <!-- basicblock-end -->
 
-![[Math - Interversion#Intégrale/Limite sur un segment]]
+![[Math - Interversion#Th. interversion limite/intégrale sur un segment]]
 
-<!-- basicblock-start oid="Obs1ExX396q6mCSVNL4ojms0" -->
-Th. CVU des classes de régularité::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{p}(D) \\
-\forall k\in[0;p-1],\;(f_{n}^{(k)})\text{ CVS} \\
-(f_{n}^{(p)})\underset{ CVU }{ \to }g
-\end{cases}\;\implies\;\begin{cases}
-(f_{n})\to f\in \mathcal{C}^{p}(D) \\
-f^{(p)}=g
-\end{cases}
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. classe de régularité par CVU]]
 
-<!-- basicblock-start oid="ObsbtocaSsCNokCuBtgkFtvb" -->
-Def. CVS d'une série de fonction::
-$$
-\forall t\in D,\;\sum f_{n}(t)<+\infty.
-$$
-<!-- basicblock-end -->
+![[Math - Établir une convergence#Convergence simple pour une série]]
 
-<!-- basicblock-start oid="ObsVXh0uwQm9EX15Js9OcBDB" -->
-Def. CVU d'une série de fonction::
-$$
-\left( \sum_{k=0}^{n} f_{k} \right)\underset{ CVU }{ \to }S.
-$$
-<!-- basicblock-end -->
+![[Math - Établir une convergence#Convergence uniforme pour une série]]
 
-<!-- basicblock-start oid="ObsxGZkZuTxC37bzNaxlfliW" -->
-Def. CVN d'une série de fonction::
-$$
-\sum \underset{ t\in D }{ \mathrm{sup} }\|f_{n}(t)\|\text{ CV}.
-$$
-<!-- basicblock-end -->
+![[Math - Établir une convergence#Convergence normale pour une série]]
 
+#todo add the finite dimension condition wherever it is needed, make it a real picture
 <!-- basicblock-start oid="ObsSMKrZ9zShaS5iO4s1US6p" -->
 Th. interconnection des CV::
 $$
@@ -102,88 +51,19 @@ $$
 $$
 <!-- basicblock-end -->
 
-<!-- basicblock-start oid="Obs6CXbKHE6nIV1nWOXk8cHX" -->
-Th. double limite pour les séries::
-$$
-\begin{cases}
-f_{n}(t)\underset{ t\to a }{ \to }l_{n}\in E \\
-\left( \sum f_{n} \right)\underset{ CVU }{ \to } S(t)
-\end{cases}\;\implies\;\begin{cases}
-\sum l_{n}\text{ CV}\\
-\lim_{ t \to a }\sum l(t)=\sum l_{n}
-\end{cases}
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. double limite série]]
 
-<!-- basicblock-start oid="ObsVTdjeohFxy7QEcyeW4fPr" -->
-Th. continuité par CVU pour les séries::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{0}(D) \\
-\left( \sum f_{n} \right)\underset{ CVU }{ \to }S
-\end{cases}\;\implies\;S\in \mathcal{C}^{0}(D).
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. continuité pour les séries par CVU]]
 
-<!-- basicblock-start oid="ObstFhdGI7RBivEa0eg8aDDJ" -->
-Th. CVU des classes de régularité pour les séries::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{p}(D) \\
-\forall k\in[0;p-1],\;\left( \sum f_{n}^{(k)} \right)\text{ CVS} \\
-\left( \sum f_{n}^{(p)} \right)\underset{ CVU }{ \to }\tilde{S}
-\end{cases}\;\implies\;\begin{cases}
-\left( \sum f_{n} \right)\to S\in \mathcal{C}^{p}(D) \\
-S^{(p)}=\tilde{S}
-\end{cases}
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. classes de régularité pour les séries par CVU]]
 
-<!-- basicblock-start oid="ObsdhugagLYIkmfPnfdeIdR2" -->
-Th. interversion série intégrale::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{0}([a,b]) \\
-\left( \sum f_{n} \right)\underset{ CVU }{ \to }S
-\end{cases}\;\implies\;\sum\int_{a}^{b}f_{n}=\int_{a}^{b}S.
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. interversion série/intégrale sur un segment]]
 
-| Suite                  | Série |
-| ---------------------- | ----- |
-| Th. double limite      | Same  |
-| Continuité             | Same  |
-| Classe de régularité   | Same  |
-| Interversion intégrale | Same  |
+![[Math - Interversion#Th. Fubini positif pour interversion série/intégrale]]
 
-<!-- basicblock-start oid="ObsbSxsZ8b75To1qEES7GtOn" -->
-Th. intégration terme à terme::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{0}_{(m)}(J) \\
-\sum f_{n}\underset{ CVS }{ \to }S\in \mathcal{C}^{0}_{(m)}(J) \\
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{L}^{1}(J) \\
-\sum \int_{J}|f_{n}|<+\infty
-\end{cases}\;\implies\;\begin{cases}
-S\in \mathcal{L}^{1}(J) \\
-\int_{J}S =\sum \int_{J}f_{n}
-\end{cases}
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. Fubini module pour interversion série/intégrale]]
 
-<!-- basicblock-start oid="Obs9EnR1p5A8s5PHXbUqH2th" -->
-Th. intégration terme à terme par CVD::
-$$
-\begin{cases}
-\forall n\in \mathbb{N},\;f_{n}\in \mathcal{C}^{0}_{(m)}(J) \\
-\sum f_{n}\underset{ CVS }{ \to }S\in \mathcal{C}^{0}_{(m)}(J) \\
-\exists\varphi \in \mathcal{L}^{1}(J),\;\forall (n,t)\in \mathbb{N}\times J,\;|\sum_{k=0}^{n}f_{n}(t)|\leq\varphi(t)
-\end{cases}\;\implies\;\begin{cases}
-S\in \mathcal{L}^{1}(J) \\
-\int_{J}S =\sum \int_{J}f_{n}
-\end{cases}
-$$
-<!-- basicblock-end -->
+![[Math - Interversion#Th. convergence dominée pour les séries]]
 
 <!-- basicblock-start oid="ObsrA7mlzNKjgGSzR3DrqLA2" -->
 Th. approximation uniforme de fonction::

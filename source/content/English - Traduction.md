@@ -78,10 +78,26 @@ Abby has just got in without knocking, as she was used to when they were just th
 
 ---
 
+# Traduction de dont
+1. Student whose study would be published will receive a prize.
+2. The COP31, which goal is to study climate change, is taking place in Turky.
+3. He told us about numerous stories, among which none were true.
+4. This house whose garden is huge, is to sell.
+5. The measures voted by the Congress, some of which citizens don't know about, would be rolled back by the President.
+6. He has four children, most of which work in others country.
+7. UBI, which goal isn't always understood, will be tested next year in UK.
+8. They gave me a lots of information, most of which were interesting.
+9. This enterprise which shares collapsed was bought by a "multinationale".
+10. Furniture you have at home, most of which comes from your family, can be sell to...
 
 
+---
 
+# article de journal
 
+Billionaires can't buy an election
+The "ultra-rich" are said to be buying democratic. This subject was put up during the whole midterm's campaign. In a meeting at Denton, Texas, democrat candidate to the Senate, James Talarico, therefore accused Elon Musk for trying to "buy of this sit in the Senate" - the richest man in the world gave close to half a billion dollar to the Republican.
+But the democratic wave on the 3rd of September show that the influence over the vote of
 
 
 
