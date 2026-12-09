@@ -215,13 +215,20 @@ Def. types de sources primaires::
 - Laser
 <!-- basicblock-end -->
 
+$$
+\Delta\lambda_{thermique}>\Delta\lambda_{spectral}>\Delta\lambda_{laser}.
+$$
+
+
 Joli schema sur la longueur des spectres sources d'émission.
 On retient
 <!-- basicblock-start oid="ObsTMJoGLszQOOgNC0TN2VrP" -->
 Prop. ordre des largeurs de spectres des sources d'émissions::
-$$\phantom{`}
+$$
+\phantom{`}
 \Delta\lambda_{thermique}>\Delta\lambda_{spectral}>\Delta\lambda_{laser}.
-\phantom{`}$$
+\phantom{`}
+$$
 <!-- basicblock-end -->
 
 On se placera dans un modèle théorique, dans lequel les sources sont parfaitement monochromatique.
