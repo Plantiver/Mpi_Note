@@ -27,13 +27,17 @@ Posons $H$, le projeté orthogonal de $T_{n}$ sur le rayon $n+1$.
 Comme ces deux rayons sont parallèles, $T_{n}H$ est orthogonal aux deux rayons.
 C'est un front d'onde.
 Par le théorème de Malus
-$$\phantom{`}
+$$
+\phantom{`}
 (SH)=(ST_{n})
-\phantom{`}$$
+\phantom{`}
+$$
 Ainsi
-$$\phantom{`}
+$$
+\phantom{`}
 (ST_{n+1})-(ST_{n})=(HT_{n+1})=na\sin i.
-\phantom{`}$$
+\phantom{`}
+$$
 De l'autre coté, il y a diffraction, donc on ne peut pas appliquer Malus directement.
 Mais, supposons qu'une source soit présente en $M$.
 Par principe de retour inverse
@@ -45,14 +49,20 @@ $$
 $$
 Posons $K$ le projeté orthogonal de $T_{n+1}$ sur le rayon $n$.
 Par les mêmes calculs que précédemment
-$$\phantom{`}
+$$
+\phantom{`}
 (T_{n+1}M)-(T_{n}M)=-na\sin\theta.
-\phantom{`}$$
+\phantom{`}
+$$
 On trouve donc
-$$\phantom{`}
+$$
+\phantom{`}
 \delta=na(\sin i-\sin\theta).
-\phantom{`}$$
+\phantom{`}
+$$
 Dans l'air, $n=1$, la condition d'interférence constructive devient
-$$\phantom{`}
+$$
+\phantom{`}
 k\lambda=a(\sin i-\sin\theta),\;k\in \mathbb{Z}.
-\phantom{`}$$
+\phantom{`}
+$$

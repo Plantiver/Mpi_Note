@@ -215,11 +215,6 @@ Def. types de sources primaires::
 - Laser
 <!-- basicblock-end -->
 
-$$
-\Delta\lambda_{thermique}>\Delta\lambda_{spectral}>\Delta\lambda_{laser}.
-$$
-
-
 Joli schema sur la longueur des spectres sources d'émission.
 On retient
 <!-- basicblock-start oid="ObsTMJoGLszQOOgNC0TN2VrP" -->
@@ -245,15 +240,19 @@ Prop. photon::
 <!-- basicblock-end -->
 
 Le processus d'émission des photons a une durée caractéristique
-$$\phantom{`}
+$$
+\phantom{`}
 \tau \sim 10^{-6}-10^{-9}s.
-\phantom{`}$$
+\phantom{`}
+$$
 C'est un phénomène quantique, à voir plus tard.
 
 Chaque photon va être décrit par un train d'onde
-$$\phantom{`}
+$$
+\phantom{`}
 s_{\text{train d'onde}}=a_{0}\cos(\omega t+\varphi_{0})
-\phantom{`}$$
+\phantom{`}
+$$
 sur une durée $\tau$.
 Par la mécanique quantique, $\varphi_{0}$ est totalement aléatoire.
 
@@ -299,22 +298,28 @@ $$
 Le premier terme est nul car valeurs moyenne d'un cosinus.
 Le deuxième est nul de même sauf si $\omega_{1}=\omega_{2}$ et $\varphi_{1}(t)=\varphi_{2}(t)$.
 Dans ce cas, on obtient simplement
-$$\phantom{`}
+$$
+\phantom{`}
 <s_{1}s_{2}>=\frac{1}{2}a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right).
-\phantom{`}$$
+\phantom{`}
+$$
 Mais les conditions sont particulièrement restrictives, pour obtenir $\varphi_{1}=\varphi_{2}$, on a besoin que les ondes soient issues de la même source.
 Dans ce cas, on parle de rayons lumineux **Cohérents**.
 
 Quand deux rayons sont non cohérent, on n'a pas d'interférence, et
-$$\phantom{`}
+$$
+\phantom{`}
 I(M)=I_{1}(M)+I_{2}(M).
-\phantom{`}$$
+\phantom{`}
+$$
 
 <!-- basicblock-start oid="ObsRRxZrS9yKUYpzK6LIP15N" -->
 Th. termes d'interférence de deux rayons::
-$$\phantom{`}
+$$
+\phantom{`}
 \frac{1}{2}a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right).
-\phantom{`}$$
+\phantom{`}
+$$
 <!-- basicblock-end -->
 
 ## 3 - Interférences à deux ondes
@@ -355,43 +360,55 @@ C'est
 
 **Cas particulier:**
 Si $a_{1}=a_{2}:=a_{0}$, on a
-$$\phantom{`}
+$$
+\phantom{`}
 I=2I_{0}\left( 1+\cos\left( \frac{2\pi}{\lambda}\delta \right) \right).
-\phantom{`}$$
+\phantom{`}
+$$
 
 **Interférence constructives:**
 $\Delta\varphi=0$, donc $\delta=k\delta ,\;k\in \mathbb{Z}$.
 Les signaux sont en phases, les ondes s'additionnent, on obtient
-$$\phantom{`}
+$$
+\phantom{`}
 I=4I_{0}.
-\phantom{`}$$
+\phantom{`}
+$$
 **Interférence destructive:**
 $\Delta\varphi=\pi$, donc $\delta=\left( k+\frac{1}{2} \right)\lambda ,\;k\in \mathbb{Z}$.
 Les signaux sont déphasés, les ondes se soustraient, on obtient
-$$\phantom{`}
+$$
+\phantom{`}
 I=0.
-\phantom{`}$$
+\phantom{`}
+$$
 
 On définit l'ordre d'interférence
 <!-- basicblock-start oid="ObsCSFbHnY6AO90rl8tXz4Sn" -->
 Def. ordre d'interférence::
-$$\phantom{`}
+$$
+\phantom{`}
 p=\frac{\delta}{\lambda}.
-\phantom{`}$$
+\phantom{`}
+$$
 <!-- basicblock-end -->
 
 Ainsi que la fonction de contraste
 <!-- basicblock-start oid="ObsTNpp5ZLD2AjhdSERQcyry" -->
 Def. fonction de contraste::
-$$\phantom{`}
+$$
+\phantom{`}
 C=\frac{I_{max}-I_{min}}{I_{max}+I_{min}}.
-\phantom{`}$$
+\phantom{`}
+$$
 <!-- basicblock-end -->
 
 Avec deux sources de puissances respectives $I_{1}$ et $I_{2}$
-$$\phantom{`}
+$$
+\phantom{`}
 C=\frac{2\sqrt{ I_{1}I_{2} }}{I_{1}+I_{2}}
-\phantom{`}$$
+\phantom{`}
+$$
 
 ## 4 - Exemple du réseau de fentes rectilignes parallèles
 

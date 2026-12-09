@@ -33,9 +33,11 @@ Pour les fentes, on observe une invariance par translation verticale, alors que 
 **Doublet Monochromatique:**
 Prenons deux sources au même endroit de longueurs d'ondes $\lambda_{1}$ et $\lambda_{2}$.
 Les rayons sont donc incohérent donc
-$$\phantom{`}
+$$
+\phantom{`}
 I=I_{1}+I_{2}
-\phantom{`}$$
+\phantom{`}
+$$
 En prenant la même intensité $I_{0}$ pour les deux
 $$
 \begin{align*}
@@ -45,12 +47,14 @@ I&=2I_{0}\left[ 2+\cos\left( \frac{2\pi}{\lambda_{1}}\delta \right)+\cos\left( \
 $$
 On pose $\lambda_{1}=\lambda_{m}+\Delta \lambda ,\;\lambda_{2}=\lambda_{m}-\Delta\lambda$, et on suppose $\Delta\lambda<<\lambda_{m}$
 Donc
-$$\phantom{`}
+$$
+\phantom{`}
 \begin{cases}
 \frac{1}{\lambda_{1}}+\frac{1}{\lambda_{2}}\simeq \frac{2}{\lambda_{m}} \\
 \frac{1}{\lambda_{1}}-\frac{1}{\lambda_{2}}\simeq \frac{2\Delta\lambda}{\lambda_{1}\lambda_{2}}
 \end{cases}
-\phantom{`}$$
+\phantom{`}
+$$
 Et donc
 $$
 \begin{align*}
@@ -66,13 +70,17 @@ On observe des "battements" liées au fait que les deux $\lambda$ n'oscillent pa
 Pleins de trucs, il faut que je note...
 
 On définit le contraste local comme, autour d'un point
-$$\phantom{`}
+$$
+\phantom{`}
 C(\delta)=\frac{I_{max,loc}-I_{min,loc}}{I_{max,loc}+I_{min,loc}}.
-\phantom{`}$$
+\phantom{`}
+$$
 Localement, l'intensité varie dans l'enveloppe:
-$$\phantom{`}
-I_{\pm}=4I_{0}
-\phantom{`}\left( 1\pm \cos\left( \frac{2\pi\Delta\lambda}{\lambda_{m}^{2}}\delta \right) \right)$$
+$$
+\phantom{`}
+I_{\pm}=4I_{0}\left( 1\pm \cos\left( \frac{2\pi\Delta\lambda}{\lambda_{m}^{2}}\delta \right) \right)
+\phantom{`}
+$$
 On a alors
 $$
 \begin{align*}
@@ -81,7 +89,3 @@ I(\delta)&=4I_{0}\left( 1+C(\delta)\cos\left( \frac{2\pi}{\lambda_{m}}\delta \ri
 \end{align*}
 $$
 Le contraste s'annule quand on ne voit plus d'interférences, on parle de brouillage des franges.
-
-$$\phantom{`}
-\iff
-\phantom{`}$$
