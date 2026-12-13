@@ -1586,6 +1586,127 @@ Mais $(f_{n})$ ne converge même pas simplement.
 
 ---
 
+### 20
+
+En 0:
+$$
+f(t)\sim \frac{t}{t}=1\in \mathcal{L}^{1}(]0;1])
+$$
+En $+\infty$:
+$$
+f(t)\sim 2te^{-t}\in \mathcal{L}^{1}([1;+\infty[)
+$$
+
+Calcul
+$$
+\begin{align*}
+I&=\int_{0}^{+\infty} \frac{2t}{e^{t}-e^{-t}}\mathrm{d}t &&\cr
+&=\int_{0}^{+\infty} 2te^{-t}\times \frac{1}{1-e^{-2t}}\mathrm{d}t &&\cr
+&=\int_{0}^{+\infty}\sum_{n=0}^{+\infty} 2te^{-(2n+1)t}\mathrm{d}t&&\cr
+&=\sum_{n=0}^{+\infty} 2\int_{0}^{+\infty}te^{-(2n+1)t}\mathrm{d}t\in \mathbb{R}\cup \mathrm{Set}( +\infty )&&\cr
+&=\sum_{n=0}^{+\infty} \frac{2}{(2n+1)^{2}}\int_{0}^{+\infty}te^{-t}\mathrm{d}t&&\cr
+&=\sum_{n=0}^{+\infty} \frac{2}{(2n+1)^{2}}&&\cr
+&=\frac{\pi^{2}}{4}.&&\cr
+\end{align*}
+$$
+
+---
+
+### 22
+En 0:
+$$
+\phantom{`}
+f(t)\sim \frac{t^{2}}{(-t)^{2}}=1\in \mathcal{L}^{1}(]0;1])
+\phantom{`}
+$$
+En $+\infty$:
+$$
+\phantom{`}
+f(t)\sim t^{2}e^{-t}\in \mathcal{L}^{1}([1;+\infty[)
+\phantom{`}
+$$
+
+$$
+\begin{align*}
+I&=\int_{0}^{+\infty}\frac{x^{2} e^{-x}}{(1-e^{-x})^{2}}\mathrm{d}x &&\cr
+&=\int_{0}^{+\infty} x^{2} \sum_{k=0}^{+\infty} e^{-kx}\sum_{k=1}^{+\infty} e^{-kx}\mathrm{d}x &&\cr
+&=\int_{0}^{+\infty}x^{2}\sum_{k=1}^{+\infty} ke^{-kx}\mathrm{d}x &&\cr
+&=\sum_{k=1}^{+\infty} k\int_{0}^{+\infty} x^{2}e^{-kx}\mathrm{d}x \in \bar{\mathbb{R}}_{+}&&\cr
+&=\sum_{k=1}^{+\infty} \frac{1}{k^{2}} \int_{0}^{+\infty}x^{2}e^{-x}\mathrm{d}x &&\cr
+&=\zeta(2)\times2!&&\cr
+&=\frac{\pi^{2}}{3}.&&\cr
+\end{align*}
+$$
+
+---
+### 31
+a)
+$$
+\phantom{`}
+\sup_{[0;x]}\left| t^{n} \right| =x^{n}\in l^{1}(\mathbb{N}).
+\phantom{`}
+$$
+Si il y avait CVN sur $]-1;1[$, il y aurait CVU, et donc par double limite, $\sum1$ CV, absurde.
+b)
+
+
+---
+### 34
+a)
+$$
+\phantom{`}
+f_{n,m}: t\to t^{n}\ln^{m}(t)\in \mathcal{C}^{0}(]0;1])
+\phantom{`}
+$$
+Problème en 0:
+$$
+\phantom{`}
+f_{n,m}(t)=o(\ln^{m}(t))\in \mathcal{L}^{1}(]0;1])
+\phantom{`}
+$$
+D'où la CV
+
+b)
+On pose $u=\ln(t)\implies t=e^{u}$
+donc $\mathrm{d}u= \frac{1}{t}\mathrm{d}t\implies \mathrm{d}t=e^{u}\mathrm{d}u$
+
+Donc
+$$
+\begin{align*}
+I_{n,m}&=\int_{0}^{1}t^{n}\ln^{m}(t)\mathrm{d}t &&\cr
+&=\int_{-\infty}^{0} e^{u(n+1)}u^{m}\mathrm{d}u&&\cr
+&=(-1)^{m}\int_{0}^{+\infty}u^{m}e^{-u(n+1)}\mathrm{d}u&&\cr
+&=(-1)^{m}\int_{0}^{+\infty}\left( \frac{v}{n+1} \right)^{m}e^{-v} \frac{1}{n+1}\mathrm{d}v &&\cr
+&=\frac{(-1)^{m}}{(n+1)^{m+1}}\int_{0}^{+\infty}v^{m}e^{-v}\mathrm{d}v&&\cr
+&=\frac{(-1)^{m}m!}{(n+1)^{m+1}}&&\cr
+\end{align*}
+$$
+
+b)
+
+Considérons
+$$
+\begin{align*}
+|I_{n,n}|&=\frac{n!}{(n+1)^{n+1}}&&\cr
+&\sim \left( \frac{n}{n+1} \right)^{n}\times \frac{\sqrt{ 2\pi n }}{n+1}\times \frac{1}{e^{n}}&&\cr
+&\sim o(e^{-n})\in l^{1}(\mathbb{N}^{\star}).&&\cr
+\end{align*}
+$$
+c)
+Par calcul directe
+Par Fubini module, puis on remplace, vu que les calculs sont les mêmes
+$$
+\begin{align*}
+I&=\int_{0}^{1}x^{x}\mathrm{d}x&&\cr
+&=\int_{0}^{1}e^{x\ln x}\mathrm{d}x&&\cr
+&=\int_{0}^{1}\sum_{n=0}^{+\infty} \frac{(x\ln x)^{n}}{n!}\mathrm{d}x&&\cr
+&=\sum_{n=0}^{+\infty} \frac{1}{n!}I_{n,n}&&\cr
+&=\sum_{n=0}^{+\infty} \frac{(-1)^{n}}{(n+1)^{n+1}}&&\cr
+&=\sum_{n=1}^{+\infty} \frac{(-1)^{n+1}}{n^{n}}&&\cr
+\end{align*}
+$$
+
+---
 ### 36
 a)
 
@@ -1655,6 +1776,54 @@ $$\phantom{`}
 \phantom{`}$$
 Bon, c'est bien absurde.
 
+---
+### 38
+a)
+$S$ est défini sur $\mathbb{R}^{\star}$.
+Soit
+$$
+\phantom{`}
+f_{n}:t\to \frac{t^{2}(-1)^{n}}{1+n^{2}t^{2}}.
+\phantom{`}
+$$
+Alors $|f_{n}|\searrow$ sur $[1;+\infty[$, donc
+$$
+\phantom{`}
+\sup_{[1;+\infty[}\left| f_{n} \right| =\frac{1}{1+n^{2}}\in l^{1}(\mathbb{N}^{\star})
+\phantom{`}
+$$
+D'où la CVU par CVN sur $[1;+\infty[$, et donc, par double limite
+$$
+\phantom{`}
+\lim_{ x\to +\infty }t^{2}S(t)= \sum_{n=1}^{+\infty} \frac{1}{n^{2}}=\frac{\pi^{2}}{6}
+\phantom{`}
+$$
+Donc
+$$
+\phantom{`}
+S(t)\sim_{+\infty} \frac{\pi^{2}}{6t^{2}}
+\phantom{`}
+$$
+b)
+
+Par CVD
+- $\forall n\in \mathbb{N}^{\star},\;f_{n}(t)\in \mathcal{C}^{0}(\mathbb{R}_{+}^{\star})$
+- $S(t)\in \mathcal{C}^{0}_{m}(\mathbb{R}_{+}^{\star})$
+$$
+\phantom{`}
+\sup_{\mathbb{N}^{\star}}|\sum_{k=1}^{n} f_{k}(t)|=\frac{1}{1+t^{2}}\in \mathcal{L}^{1}(\mathbb{R}_{+}^{\star})\text{ par SSA}
+\phantom{`}
+$$
+$$
+\begin{align*}
+I&=\int_{0}^{+\infty}\sum_{n=1}^{+\infty} \frac{(-1)^{n}}{1+n^{2}t^{2}}\mathrm{d}t &&\cr
+&=\sum_{n=1}^{+\infty} \frac{(-1)^{n}}{n}\left[ \arctan(nt) \right]_{0}^{t\to +\infty} &&\cr
+&=\frac{\pi}{2}\sum_{n=1}^{+\infty} \frac{(-1)^{n}}{n}&&\cr
+&=-\frac{\pi \ln2}{2}&&\cr
+\end{align*}
+$$
+
+---
 ### 43
 $$\phantom{`}
 f_{n}: x\to(x^{2}+1) \frac{ne^{x}+xe^{-x}}{n+x}.
@@ -1771,6 +1940,24 @@ Ainsi, en 0, on a $+\infty$ comme limite.
 
 ---
 
+### 52
+Okay, why not, à faire demain
+La première intégrale par $x-1>-1$ en $0$ et par $t^{x}e^{-x}\in \mathcal{L}^{1}([1+\infty[)$.
+La deuxième, pour les mêmes raisons.
+La somme converge car $x+1>1$.
+
+Calcul
+$$
+\begin{align*}
+I(x)&=\int_{0}^{+\infty} \frac{t^{x}e^{-t}}{1-e^{-t}}\mathrm{d}t &&\cr
+&=\int_{0}^{+\infty} t^{x} \sum_{k=1}^{+\infty} e^{-kt}\mathrm{d}t &&\cr
+&=\sum_{n=1}^{+\infty}\int_{0}^{+\infty} t^{x}e^{-nt}\mathrm{d}t &&\cr
+&=\sum_{n=1}^{+\infty} \int_{0}^{+\infty} \left( \frac{u}{n} \right)^{x}e^{-u} \frac{1}{n}\mathrm{d}u&&\cr
+&=\left( \sum_{n=1}^{+\infty} \frac{1}{n^{x+1}} \right)\left( \int_{0}^{+\infty}u^{x}e^{-u}\mathrm{d}u \right).&&\cr
+\end{align*}
+$$
+
+---
 ### 61
 a)
 Soit $x \in\left[ 0; \frac{\pi}{2} \right]$
@@ -1800,7 +1987,21 @@ c)
 Par TDL en 0.
 
 ---
+### 53
+a)
+Si $\alpha=0$, alors $g_{n}(t)=0$, donc $g(t)=0$
+Si $\alpha \not=0$, alors $|g_{n}(t)|\leq e^{-nt}\in l^{1}(\mathbb{N}^{\star})$ ssi $t>0$.
+Ainsi, $D_{g}=\mathbb{R}_{+}$
 
+b)
+$$
+\begin{align*}
+g(t)&=\sum_{n=1}^{+\infty} e^{-nt}&&\cr
+\end{align*}
+$$
+
+
+---
 ### 62
 
 a)
@@ -1870,6 +2071,115 @@ Ainsi, on obtient bien que c'est intégrable, par calcul direct.
 
 ---
 
+
+# [[Math - Lesson - 14|Chapitre 14]]
+
+### 1
+a)
+C'est un endomorphisme orthogonal, par calcul des produits scalaire entre les colonnes. Ensuite,
+$$
+\phantom{`}
+\det B=1
+\phantom{`}
+$$
+et donc, par le cours, $\oplus$ le fait que $\mathrm{tr}B=1+\cos\theta$.
+Donc
+$$
+\phantom{`}
+\theta=\mathrm{arcos}\left( \frac{4}{3} \right).
+\phantom{`}
+$$
+et
+$$
+\phantom{`}
+D=\mathrm{Vect}(\begin{pmatrix}
+1 \\
+0 \\
+1
+\end{pmatrix})
+\phantom{`}
+$$
+---
+### 5
+a)
+(ii) => (i)
+Alors
+$$
+\phantom{`}
+\forall X,Y,\;<X;M^{T}Y> =<X;M^{-1}Y> \implies \forall Y,\;M^{T}Y=M^{-1}Y\implies M^{T}=M^{-1}.
+\phantom{`}
+$$
+(i) => (ii)
+La même dans l'autre sens.
+
+b)
+Soit $\lambda \in \mathrm{Sp} M$, et $X$ non nul tq
+$$
+\begin{align*}
+MX&=\lambda X&&\cr
+\left| \lambda \right| \cdot\|X\|&\leq \frac{1}{2}(\|AX\|^{2}+\|A^{T}X\|)&&\cr
+|\lambda|&\leq1.&&\cr
+\end{align*}
+$$
+c)
+(i)
+Soit $X\in \mathrm{Ker}(A+I_{n})$, alors
+$$
+\begin{align*}
+0&=AX+X&&\cr
+&=X^{T}(AX+X)&&\cr
+&=\underbrace{ <X:AX> }_{ 0 }+\|X\|^{2}&&\cr
+&=X.&&\cr
+\end{align*}
+$$
+Donc $A+I_{n}$ inversible.
+
+(ii)
+$$
+\begin{align*}
+PP^{T}&=(I_{n}-A)(I_{n}+A)^{-1}(I_{n}+A^{T})^{-1}(I_{n}-A^{T})&&\cr
+&=(I_{n}-A)\dots&&\cr
+\end{align*}
+$$
+Pas d'idée.
+
+---
+### 6
+Bon, par 5.b.
+
+---
+### 15
+
+a)
+Soit $M=\begin{pmatrix}0 & 1 \\  -1 & 0\end{pmatrix}$
+Alors,
+$$
+\phantom{`}
+<MX:X> =0.
+\phantom{`}
+$$
+Et aussi les trucs dont c'est antisymétrique en fait
+b)
+(i) => (ii)
+$$
+\begin{align*}
+<u(x):u(y)>&=<x:u^{\star}\circ u(y)>&&\cr
+&=<x:u\circ u^{\star}(y)>&&\cr
+&=<u^{\star}(x):u^{\star}(y)>&&\cr
+\end{align*}
+$$
+(ii) => (iii)
+$$
+\begin{align*}
+\|u(x)\|^{2}&=<u(x):u(x)>&&\cr
+&=<u^{\star}(x):u^{\star}(x)>&&\cr
+&=\|u^{\star}(x)\|.&&\cr
+\end{align*}
+$$
+(iii) => (i)
+Heuuu, j'ai passs
+
+
+
+---
 ### New
-
-

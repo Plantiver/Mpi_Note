@@ -44,6 +44,7 @@ Prop. matrices orthonormales::
 - $M^{-1}=M^{T}$
 - $\det M=\pm1$
 - $\forall X,\;\|MX\|=\|X\|$
+- $\left| [M]_{i,j} \right|\leq 1$
 - La famille des lignes ou celle des colonnes de M est orthonormale.
 <!-- basicblock-end -->
 

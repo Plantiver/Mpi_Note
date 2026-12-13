@@ -18,7 +18,7 @@ On notera $f: (x,t)\to f(x,t)$ ou $f_{n}(t)$ pour $x=n \in \mathbb{N}$.
 | -------------- | ---------------- | --------------------------------------------- | --------- | ---------- |
 | **Limite**     | CVU              |                                               |           |            |
 | **Série**      | CVU              | Fubini                                        |           |            |
-| **Intégrale**  | CVU segment, CVD | Fubini, CVU segment, CVD (voir carte mentale) | Fubini    |            |
+| **Intégrale**  | CVU segment, CVD | Fubini, CVU segment, CVD (voir carte mentale) | X         |            |
 | **Continuité** | CVU              | CVU                                           | CVD       | X          |
 
 # Limite/Limite
