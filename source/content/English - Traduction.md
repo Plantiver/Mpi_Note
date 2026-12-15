@@ -97,15 +97,25 @@ Abby has just got in without knocking, as she was used to when they were just th
 
 Billionaires can't buy an election
 The "ultra-rich" are said to be buying democratic. This subject was put up during the whole midterm's campaign. In a meeting at Denton, Texas, democrat candidate to the Senate, James Talarico, therefore accused Elon Musk for trying to "buy of this sit in the Senate" - the richest man in the world gave close to half a billion dollar to the Republican.
-But the democratic wave on the 3rd of September show that the influence over the vote of
+But the democratic wave on the 3rd of September show that the influence of billionaires' money on the vote come out has been somewhat overestimated.
+To no avail
 
+---
 
+Europe is becoming their cup of tea.
 
+By voting for the 
 
+---
 
-
-
-
+While he was massaging her feets and ankles, her father told her: "I've met Rouvière, right ago. He's coming for you. He made a compliment about your face."
+"What did he say?"
+"Nothing. That times are hard. That we would have an iron parlement at the second tour. But you? What did you wanted to tell him?"
+"Postage stamps" responded Mathilde. Her father always knew how she was hideaway, he wasn't astonished.
+"So, you've been interested by a ton of things lately. Bicycle, Box, wine from Anjou, and now, stamps."
+"I'm educating myself" she said, "You should try too. I'm sure that you aren't even able to cite any ship which has done the San Francisco-Vancouver treversée in 1898"
+He laughed.
+"You got me. But what is it really with the stamps?"
 
 
 

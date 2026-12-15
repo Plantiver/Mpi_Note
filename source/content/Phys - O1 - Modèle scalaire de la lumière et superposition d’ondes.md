@@ -15,12 +15,7 @@ c=\lambda f
 $$
 Avec nos conditions de travaille, $f$ est très grand.
 
-<!-- basicblock-start oid="Obs0PwRTyZ7PtTJLBkdEXYiX" -->
-Def. indice optique d'un milieu::
-$$
-n_{m}=\frac{c}{c_{m}}.
-$$
-<!-- basicblock-end -->
+![[Phys - OR#Indice optique d'un milieu]]
 Ainsi, dans le vide, $n=1$, sinon $n>1$.
 
 Ordre de grandeur
@@ -54,16 +49,7 @@ On définit l'éclairement (ou intensité lumineuse) $I$ comme la puissance surf
 Cet éclairement est proportionnel à $E^{2}(t,x)$.
 On peut négliger les aspects vectoriels de la lumière dans le cadre du modèle scalaire, dans lequel $E(t,x)\propto s(t,M)=a(M)\cos(\omega t+\varphi(M))$, la vibration lumineuse.
 
-<!-- basicblock-start oid="Obs7EOvS9dcC3N9zcDWIvt9Y" -->
-Def. vibration lumineuse::
-$$
-s(t,M)=a(M)\cos(\omega t+\varphi(M)).
-$$
-<!-- basicblock-end -->
-avec
-- $a(M)$ l'amplitude au point $M$
-- $\omega$ la pulsation du champ
-- $\varphi(M)$ la phase en $M$.
+![[Phys - OR#Vibration lumineuse]]
 
 On note souvent, en complexe
 $$
@@ -85,12 +71,7 @@ Alors, la phase en $M$ correspond à celle au point $S$
 $\varphi(M)=\varphi(S)-\omega \tau$
 
 On définit le chemin optique
-<!-- basicblock-start oid="ObsQoEXiv88YAq3GN6BUTxpQ" -->
-Def. chemin optique::
-$$
-(SM)=\int_{\gamma}n\mathrm{d}l.
-$$
-<!-- basicblock-end -->
+![[Phys - OR#Chemin optique]]
 
 Alors
 $$
@@ -101,14 +82,7 @@ Dans un milieu homogène, $n$ est constant, donc
 $$
 \omega \tau=\frac{2\pi}{\lambda}nSM.
 $$
-<!-- basicblock-start oid="ObsQOgw37ikPGhcc4rP7YeHi" -->
-Prop. différence de phase entre deux points::
-$$
-\varphi(M)=\varphi(S)-\frac{2\pi}{\lambda}(SM).
-$$
-<!-- basicblock-end -->
-
-$(SM)$ est la distance parcourue par la lumière dans le vide pendant le temps de propagation.
+![[Phys - OR#Différence de phase]]
 
 ###### Onde sphérique ou plane
 plaçons nous dans un milieu homogène
@@ -134,7 +108,7 @@ On prendra toujours $\varphi(S)=0$, car on peut décider du début de l'expérie
 ##### Les surfaces d'ondes
 
 Une surface d'ondes est une surface tel que tout point aient le même chemin optique.
-#todo Def.
+![[Phys - OR#Surface d'onde]]
 On parle de surface équiphase.
 
 Pour une onde sphérique, les surfaces sont les sphères.
@@ -142,28 +116,16 @@ Pour une onde planes, se sont les plans.
 
 Une source placée au point focale objet d'une lentille, on transforme une onde sphérique en onde plane, dans les conditions de Gauss.
 On peut faire la même chose dans l'autre sens.
-##### Les conditions de Gauss
-- Angles faible
-- Rayon proche de l'axe optique.
+![[Phys - OR#Condition de Gauss]]
 
 ## 4 - Le théorème de Malus
 
 Rappels sur l'optique géométrique:
-<!-- basicblock-start oid="Obsox9MMiEkHRtUTK8K2cgOB" -->
-Def. modèle de l'optique géométrique::
-- En milieu homogène, les rayons se propagent en lignes droites
-- Les rayons sont indépendants
-- Principe du retour inverse.
-<!-- basicblock-end -->
+![[Phys - OR#Condition de l'optique géométrique]]
 
 Des trois, la seule qui est fausse est la deuxième.
 
-<!-- basicblock-start oid="Obsirw2TqSJOH3ZzLD4z1niA" -->
-Def. principe du retour inverse::
-- Si on inverse source et point d'observation, la lumière suit le même trajet.
-<!-- basicblock-end -->
-
-Donc $(SM)=(MS)$.
+![[Phys - OR#Principe du retour inverse]]
 
 ![[Phys - Formule#Théorème de Malus]]
 
@@ -184,13 +146,7 @@ Temps de réponse
 - meilleur caméra $\sim 10^{6}image\cdot s^{-1}$
 Aujourd'hui, il est impossible de distinguer les fréquences optiques, on observe uniquement une moyenne temporelle.
 
-Donc
-<!-- basicblock-start oid="ObsPpntTJvTv87sqkzq4XoLp" -->
-Def. intensité lumineuse::
-$$
-I(M)=K<s^{2}(M,T)>
-$$
-<!-- basicblock-end -->
+![[Phys - OR#Intensité lumineuse]]
 
 Donc, avec notre définition
 $$
@@ -205,58 +161,40 @@ $$
 ## 1 - Les sources de lumières
 
 On distingues deux types de sources:
-- Les sources primaires: thermique (corps noir), spectrale, laser
-- Les sources secondaires, qui ne font que réfléchir la lumière
+![[Phys - OR#Types de source de lumière]]
 
-<!-- basicblock-start oid="ObsnsXqhRBbbfrnuAT4qmHUb" -->
-Def. types de sources primaires::
-- Thermique (corps noir)
-- Spectrale
-- Laser
-<!-- basicblock-end -->
+![[Phys - OR#Types de sources primaires]]
 
-Joli schema sur la longueur des spectres sources d'émission.
-On retient
-<!-- basicblock-start oid="ObsTMJoGLszQOOgNC0TN2VrP" -->
-Prop. ordre des largeurs de spectres des sources d'émissions::
-$$
-\phantom{`}
-\Delta\lambda_{thermique}>\Delta\lambda_{spectral}>\Delta\lambda_{laser}.
-\phantom{`}
-$$
-<!-- basicblock-end -->
+#todo Joli schema sur la longueur des spectres sources d'émission.
 
-On se placera dans un modèle théorique, dans lequel les sources sont parfaitement monochromatique.
+![[Phys - OR#Largeur des spectre des sources d'émission]]
+
+Dans la suite, on se placera dans un modèle théorique, dans lequel les sources sont parfaitement monochromatique.
 
 ### Modèle des trains d'ondes
 
 La lumière possède des propriétés d'onde et de corpuscule.
-On appelle photon ces particules.
-<!-- basicblock-start oid="Obsoblk42cUZKdM2OxpTBMfQ" -->
-Prop. photon::
-- De masse nulle
-- De célérité $c$
-- D'énergie $h\nu$.
-<!-- basicblock-end -->
+On appelle photon ces particules
+![[Phys - OR#Caractéristique du photon]]
 
-Le processus d'émission des photons a une durée caractéristique
+Le processus d'émission des photons n'est pas instantané, il a une durée caractéristique
 $$
 \phantom{`}
 \tau \sim 10^{-6}-10^{-9}s.
 \phantom{`}
 $$
-C'est un phénomène quantique, à voir plus tard.
-
-Chaque photon va être décrit par un train d'onde
-$$
-\phantom{`}
-s_{\text{train d'onde}}=a_{0}\cos(\omega t+\varphi_{0})
-\phantom{`}
-$$
+Ainsi, chaque photon, à cause de sa nature d'onde, a une longueur dans l'espace et le temps, et l'on choisit de modéliser ça par un train d'onde
+![[Phys - OR#Train d'onde]]
 sur une durée $\tau$.
 Par la mécanique quantique, $\varphi_{0}$ est totalement aléatoire.
 
-Une onde lumineuse est composée de beaucoup de photons émis en permanence.
+Une onde lumineuse est composée de beaucoup de photons émis en permanence, et va donc être la superposition de leur train d'onde
+$$
+\phantom{`}
+s=a\cos(\omega t+\varphi).
+\phantom{`}
+$$
+Il s'agit de la vibration lumineuse.
 
 ## 2 - Superposition d'ondes lumineuses
 
@@ -286,7 +224,8 @@ I(M)&<s^{2}>&&\cr
 $$
 On obtient un terme d'interférences en plus.
 
-**Rq:** En mécanique, on observe juste onde1+onde2, parce qu'on peut observer l'onde directement.
+**Rq:**
+En mécanique classique, on observe l'onde directement, et pas sa moyenne, donc les ondes s'additionnes, et il n'y a pas d'interférence.
 
 Étudions ce terme d'interférences
 $$
@@ -304,7 +243,7 @@ $$
 \phantom{`}
 $$
 Mais les conditions sont particulièrement restrictives, pour obtenir $\varphi_{1}=\varphi_{2}$, on a besoin que les ondes soient issues de la même source.
-Dans ce cas, on parle de rayons lumineux **Cohérents**.
+![[Phys - OR#Cohérence]]
 
 Quand deux rayons sont non cohérent, on n'a pas d'interférence, et
 $$
@@ -312,16 +251,6 @@ $$
 I(M)=I_{1}(M)+I_{2}(M).
 \phantom{`}
 $$
-
-<!-- basicblock-start oid="ObsRRxZrS9yKUYpzK6LIP15N" -->
-Th. termes d'interférence de deux rayons::
-$$
-\phantom{`}
-\frac{1}{2}a_{1}a_{2}\cos\left( \frac{2\pi}{\lambda}\delta \right).
-\phantom{`}
-$$
-<!-- basicblock-end -->
-
 ## 3 - Interférences à deux ondes
 
 Soient 2 sources cohérentes.
@@ -353,7 +282,7 @@ I(M)&=\frac{1}{2}\underline{s}\underline{s}^{\star}&&\cr
 &=\underbrace{ \frac{1}{2}a_{1}^{2} }_{ I_{1} }+\underbrace{ \frac{1}{2}a_{2}^{2} }_{ I_{2} }+2\sqrt{ I_{1}I_{2} }\cos\left( \frac{2\pi}{\lambda}\delta \right).&&\cr
 \end{align*}
 $$
-avec $\delta=(S_{2}M)-(S_{1}M)$, choisi positif pour simplifier les calculs (sans importance car dans un cosinus).
+avec $\delta=(S_{2}M)-(S_{1}M)$, que l'on choisira souvent positif pour simplifier les calculs (sans importance car dans un cosinus).
 
 C'est
 ![[Phys - Formule#Formule de Fresnel]]

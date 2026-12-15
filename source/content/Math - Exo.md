@@ -2117,7 +2117,7 @@ Soit $\lambda \in \mathrm{Sp} M$, et $X$ non nul tq
 $$
 \begin{align*}
 MX&=\lambda X&&\cr
-\left| \lambda \right| \cdot\|X\|&\leq \frac{1}{2}(\|AX\|^{2}+\|A^{T}X\|)&&\cr
+\left| \lambda \right| \cdot\|X\|&\leq \frac{1}{2}(\|AX\|+\|A^{T}X\|)&&\cr
 |\lambda|&\leq1.&&\cr
 \end{align*}
 $$
@@ -2142,10 +2142,72 @@ PP^{T}&=(I_{n}-A)(I_{n}+A)^{-1}(I_{n}+A^{T})^{-1}(I_{n}-A^{T})&&\cr
 \end{align*}
 $$
 Pas d'idée.
+ça commute
+
+(iii)
+Similairement à (i)
+
+$$
+\begin{align*}
+0&=PX+X&&\cr
+&=<X:PX>+\|X\|^{2}&&\cr
+&=<(I_{n}+A)X:(I_{n}+A)^{-1}X>+\|X\|^{2}&&\cr
+\end{align*}
+$$
+Ha non...
+
 
 ---
 ### 6
 Bon, par 5.b.
+
+---
+
+### 14
+a)
+$P$ est scindé si toutes ses racines sont réelles.
+Soit $x,z,\bar{z}$ les racines de $P$, alors il s'écrit
+$$
+\begin{align*}
+P&=(X-x)(X-z)(X-\bar{z})&&\cr
+&=X^{3}\underbrace{ -(x+z+\bar{z}) }_{ a }X^{2}+\underbrace{ (xz+x\bar{z}+z\bar{z}) }_{ b }X\underbrace{ -xz\bar{z} }_{ c }&&\cr
+\end{align*}
+$$
+Cela fonctionne pour tout $x,z,\bar{z}$.
+b)
+Cette matrice est symétrique réel, donc par le théorème spectral est DZ.
+Ainsi, si c'est une matrice de rotation, c'est $I_{3}$ ou $\begin{pmatrix}1 & 0 & 0 \\  0 & -1 & 0 \\  0 & 0 & -1\end{pmatrix}$, car son spectre est dans $\mathrm{Set}( -1;1 )$.
+
+Or $I_{3}$ c'est impossible, sinon la matrice serait $I_{3}$.
+Par invariance de la trace, on a donc $\alpha+\beta+\gamma=-1$.
+
+On veut
+$$
+\phantom{`}
+\begin{cases}
+\alpha^{2}+\beta^{2}+\gamma^{2}&=1 \\
+\alpha\beta+\alpha\gamma+\beta\gamma & =0 \\
+\alpha(\gamma\beta-\alpha^{2})-\beta(\beta^{2}-\alpha\gamma)+\gamma(\alpha\beta-\gamma^{2}) & =1.
+\end{cases}
+\phantom{`}
+$$
+Par la troisième et première ligne, on en déduit
+$$
+\phantom{`}
+\alpha\beta\gamma=\frac{2}{3}.
+\phantom{`}
+$$
+On veut de plus que 
+Ce sont les racines de
+$$
+\phantom{`}
+P=X^{3}+X^{2}-\frac{2}{3}.
+\phantom{`}
+$$
+
+
+
+
 
 ---
 ### 15
@@ -2178,6 +2240,27 @@ $$
 $$
 (iii) => (i)
 Heuuu, j'ai passs
+Par identité de polarisation sur le bon produit scalaire, puis on dépolarise.
+
+---
+
+### 44
+Mais, elle est DZ car sym réel, donc, vu que son spectre est dans {-1,1}, et que le det vaut 1, c'est soit I3, soit diag(1,-1,-1). Or, c'est pas I3, sinon ça le serait dans toute base.
+Donc sa trace c'est -1.
+
+a)
+Par le cour.
+
+b)
+En fait
+$$
+\phantom{`}
+E=\mathrm{Im}v\overset{ \bot }{ \oplus  }\mathrm{Ker}v.
+\phantom{`}
+$$
+c)
+
+
 
 
 
