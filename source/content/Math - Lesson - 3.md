@@ -68,7 +68,7 @@ Prop. trace::
 <!-- basicblock-start oid="Obsf89X12W1JPwSAakDcf0Ac" -->
 Def. determinant d'une matrice::
 $$
-\phantom{`}\det A=\sum_{\sigma \in \mathfrak{S}_{n}}\varepsilon(\sigma)\prod_{i=1}^{n}a_{i,\sigma(i)}\phantom{`}
+\phantom{`}\det A=\sum_{\sigma \in \mathfrak{S}_{n} }\varepsilon(\sigma)\prod_{i=1}^{n}a_{i,\sigma(i)}\phantom{`}
 $$
 <!-- basicblock-end -->
 

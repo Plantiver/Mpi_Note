@@ -15,7 +15,7 @@ deck: phys
 - Newton
 ##### Miroir et dioptre plan
 ##### Indice optique d'un milieu
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsbjRFU843avs2q9fnPpCks" -->
 Def. indice optique d'un milieu::
 $$
 \phantom{`}
@@ -31,7 +31,7 @@ Def. modèle de l'optique géométrique::
 - Principe du retour inverse.
 <!-- basicblock-end -->
 ##### Condition de Gauss
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsEIeMoT23FakCMBshdgE95" -->
 Def. condition de Gauss::
 - Angle des rayons incidents faible
 - Rayon proche de l'axe optique.
@@ -65,7 +65,7 @@ $$
 $$
 <!-- basicblock-end -->
 ##### Différence de marche
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObszJqTR20tnAfz8DI2inzFd" -->
 Def. différence de marche::
 $$
 \phantom{`}
@@ -74,7 +74,7 @@ $$
 $$
 <!-- basicblock-end -->
 ##### Surface d'onde
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsjF9dJmCg6PRyWOmc58wEB" -->
 Def. surface d'onde::
 $$
 \phantom{`}
@@ -84,7 +84,7 @@ $$
 <!-- basicblock-end -->
 
 ##### Principe du retour inverse
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsoQKg723IBypS3kjSdKel3" -->
 Def. principe du retour inverse::
 - Si on inverse source et point d'observation, la lumière suit le même trajet
 - $(SM)=(MS)$.
@@ -97,7 +97,7 @@ I(M)=K<s^{2}(M,T)>
 $$
 <!-- basicblock-end -->
 ##### Types de source de lumière
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsWCMAWtWahgn68YS4fwpmB" -->
 Def. types de sources de lumière::
 - Sources primaires
 - Sources secondaires
@@ -126,7 +126,7 @@ Prop. caractéristique du photon::
 - D'énergie $h\nu$.
 <!-- basicblock-end -->
 ##### Train d'onde
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsDBgfJazJG1iPuC8B1w6BI" -->
 Def. train d'onde::
 $$
 \phantom{`}
@@ -135,7 +135,7 @@ s_{\text{train d'onde}}=a_{0}\cos(\omega t+\varphi_{0}).
 $$
 <!-- basicblock-end -->
 ##### Cohérence
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsbGBB2hdGQ1EaDHEHrRQCc" -->
 Def. cohérence::
 - Deux rayons issues de la même source.
 <!-- basicblock-end -->

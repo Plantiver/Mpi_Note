@@ -4,7 +4,7 @@ deck: math
 <!-- basicblock-start oid="Obs2bj85bpGMtggr2c81a3YA" -->
 Def. intégrale impropre::
 $$
-\int_{[a,b[}f(t)\mathrm{d}t.
+\int_{[a,b[}f(t)\mathrm{d}t,\;f\in \mathcal{C}^{0}([a,b[)
 $$
 <!-- basicblock-end -->
 

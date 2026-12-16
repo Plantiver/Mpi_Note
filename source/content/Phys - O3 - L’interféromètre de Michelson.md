@@ -26,7 +26,7 @@ Pour avoir plus de luminosité, il faut une source étendue.
 
 Ainsi, dans un point d'observation quelconque, on n'observes pas à priori d'interférence par brouillage spatial.
 
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsfqJgkRb0zKN1f0rw25XoT" -->
 Th. de localisation::
 - Avec une source étendue, on observe des interférences très lumineuse localisées à l'intersection des rayons issues d'un même rayon source
 <!-- basicblock-end -->

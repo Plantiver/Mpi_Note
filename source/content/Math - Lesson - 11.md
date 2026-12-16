@@ -18,8 +18,8 @@ $$
 
 <!-- basicblock-start oid="ObskqI4VzRqJXValfXN3DgLf" -->
 Th. série de référence::
-- $\sum_{n=p}^{+\infty}a^{n}=\frac{a^{p}}{1-a}$ si $|a|< 1$
-- $\sum_{n=0}^{+\infty} \frac{1}{n^{\alpha}}$ CV ssi $\alpha>1$
+- $\sum_{n=p}^{+\infty}a^{n}=\frac{a^{p} }{1-a}$ si $|a|< 1$
+- $\sum_{n=0}^{+\infty} \frac{1}{n^{\alpha} }$ CV ssi $\alpha>1$
 - Les DSE CVA sur leur rayon de convergence.
 <!-- basicblock-end -->
 
@@ -39,7 +39,7 @@ $$
 <!-- basicblock-start oid="ObsKtW9w7Dl78v8nVbAh01w4" -->
 Th. règle d'Alembert::
 $$
-|\frac{u_{n+1}}{u_{n}}|\underset{ n }{ \to }l,\;\begin{cases}
+|\frac{u_{n+1} }{u_{n} }|\underset{ n }{ \to }l,\;\begin{cases}
 l<1\;\implies\;\sum u_{n}\text{ CVA} \\
 l>1 \;\implies\;\sum u_{n}\text{ DVG}
 \end{cases}
@@ -104,17 +104,19 @@ $$
 <!-- basicblock-start oid="ObsaDxeMX4rPZZkxHhOaO2Uu" -->
 Def. somme d'une famille sommable::
 $$
-\sum_{i\in I}a_{i}=sup_{J\subset I\text{ fini}}\left( \sum_{j\in J}a_{j} \right)
+\sum_{i\in I}a_{i}=sup_{J\subset I\text{ fini} }\left( \sum_{j\in J}a_{j} \right)
 $$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="ObstWPj7LkqFVaJlJk9B5wO5" -->
 Th. sommation par paquet::
 $$
+\phantom{`}
 \begin{cases}
-p_{n}=\sum_{i\in I_{n}}a_{i}<+\infty \\
-S=\sum_{n\in \mathbb{N}}p_{n}<+\infty
-\end{cases}\;\implies\;\sum_{i\in \bigsqcup I_{n}}a_{i}=S.
+p_{n}=\sum_{i\in I_{n} }a_{i}<+\infty \\
+S=\sum_{n\in \mathbb{N} }p_{n}<+\infty
+\end{cases}\;\implies\;\sum_{i\in \bigsqcup I_{n} }a_{i}=S.
+\phantom{`}
 $$
 <!-- basicblock-end -->
 

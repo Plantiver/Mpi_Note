@@ -34,7 +34,7 @@ Prop. Implémentation d'un graphe par liste d'adjacence::
 
 <!-- basicblock-start oid="ObsQNVFHVlsi5zEhef5ypfbD" -->
 Prop. Implémentation d'un graphe par matrice d'adjacence::
-- On stock tout les sommet dans une grande matrice
+- On stoque tout les sommet dans une grande matrice
 - Le coefficient $G_{i,j}$ est le poids de l'arc $(i,j)$ s'il existe, $+\infty$ sinon.
 <!-- basicblock-end -->
 
@@ -88,7 +88,7 @@ $$
 Def. Composante Connexe d'un graphe::
 - $P\in S$ maximal
 - $G_{|P}$ est connexe.
-<!-- basicblock-en\tod -->
+<!-- basicblock-end -->
 
 <!-- basicblock-start oid="Obsf6wLyxjjkQDoLLsuvIFSB" -->
 Def. Cycle absorbant::
@@ -100,49 +100,4 @@ Def. Heuristique admissible::
 - $h_{t}(t)=0$
 - si $u\underset{ d }{ \to }t$, alors $h_{t}(u)\leq d$.
 <!-- basicblock-end -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 

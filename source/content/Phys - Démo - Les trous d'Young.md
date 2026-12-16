@@ -56,14 +56,20 @@ $$
 Et donc, au centre, on obtient une luminosité maximale.
 
 On appelle interfrange la distance entre deux points d'interférence constructives successifs.
-$$\phantom{`}
+$$
+\phantom{`}
 i=x_{p+1}-x_{p}
-\phantom{`}$$
+\phantom{`}
+$$
 Or
-$$\phantom{`}
+$$
+\phantom{`}
 \cos\left( \frac{2\pi}{\lambda} \frac{ax_{n}}{D} \right)=1\iff x_{n}=n\frac{\lambda D}{a},\;n\in \mathbb{Z}
-\phantom{`}$$
+\phantom{`}
+$$
 Et, on obtient donc
-$$\phantom{`}
+$$
+\phantom{`}
 i=\frac{\lambda D}{a}.
-\phantom{`}$$
+\phantom{`}
+$$

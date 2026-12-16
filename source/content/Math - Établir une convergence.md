@@ -45,13 +45,13 @@ $$
 <!-- basicblock-end -->
 ## Convergence dominée
 ### Convergence dominée pour une suite
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obsn137wzWFEd1F708zluVGa" -->
 Def. CVD d'une suite de fonction::
 - $f_{n}\underset{ \underset{ D }{ CVS } }{ \to }f$
 - $(t\to\sup_{n\in \mathbb{N}}\left| f_{n}(t) \right|)\in \mathcal{L}^{1}(D)$.
 <!-- basicblock-end -->
 ### Convergence dominée pour une série
-<!-- basicblock-start -->
+<!-- basicblock-start oid="ObsRtI885A9VVzjqs73fTlSz" -->
 Def. CVD pour une série de fonction::
 - $\sum f_{n}\underset{ \underset{ D }{ CVS } }{ \to }S$
 - $\left( t\to\sup_{n\in \mathbb{N}}\left| \sum_{k=0}^{n}f_{n}(t) \right| \right)\in \mathcal{L}^{1}(D)$.

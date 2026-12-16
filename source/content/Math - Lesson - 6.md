@@ -33,7 +33,7 @@ $$
 <!-- basicblock-start oid="ObsmvlSb6VoySW3BwIGTxizk" -->
 Th. Racine du polynôme minimal::
 $$
-\mathrm{Rac}_{\mathbb{K}}u=\mathrm{Sp}_{\mathbb{K}}u.
+\mathrm{Rac}_{\mathbb{K} }u=\mathrm{Sp}_{\mathbb{K} }u.
 $$
 <!-- basicblock-end -->
 
@@ -47,7 +47,9 @@ $$
 <!-- basicblock-start oid="ObsQZCb6xbLUSYcswwjEh9Sw" -->
 Th. Décomposition des noyaux::
 $$
-P=\prod P_{i},\;\forall i\not=j,\;P_{i}\wedge P_{j}=1 \;\implies\;\mathrm{Ker}P(u) = \bigoplus\mathrm{Ker}P_{i}(u). 
+\phantom{`}
+P=\prod P_{i},\;\forall i\not=j,\;P_{i}\wedge P_{j}=1 \;\implies\;\mathrm{Ker}P(u) = \bigoplus\mathrm{Ker}P_{i}(u).
+\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -55,9 +57,9 @@ $$
 Th. 5 CNS de DZ::
 - $E=\bigoplus_{\mu \in \mathrm{Sp}u}E_{\mu}(u)$
 - $\mathrm{dim}E=\sum_{\mu \in \mathrm{Sp}u}\mathrm{dim}E_{\mu}(u)$
-- $\chi_{u}=\prod_{\mu \in \mathrm{Sp}u}(X-\mu)^{m_{\mu}}$ et $\forall \mu \in \mathrm{Sp}u,\;\mathrm{dim}E_{\mu}u=m_{\mu}$
+- $\chi_{u}=\prod_{\mu \in \mathrm{Sp}u}(X-\mu)^{m_{\mu} }$ et $\forall \mu \in \mathrm{Sp}u,\;\mathrm{dim}E_{\mu}u=m_{\mu}$
 - $\pi_{u}=\prod_{\mu \in \mathrm{Sp}u}(X-\mu)\in \mathbb{K}[X]$
-- $\exists P\in \mathbb{K}[X],\;\begin{cases}P(u)=0\cr P=\prod(X-\lambda_{i}),\;(i\not=j\implies\lambda_{i}\not=\lambda_{j})\end{cases}$
+- $\exists P\in \mathbb{K}[X],\;\begin{cases}P(u)=0\cr P\text{ SARS} \end{cases}$
 <!-- basicblock-end -->
 
 <!-- basicblock-start oid="Obswos35LzH0Lr8ARFJLT3aQ" -->

@@ -135,7 +135,7 @@ $$
 \phantom{`}
 $$
 Cette limite est la longueur de cohérence
-<!-- basicblock-start -->
+<!-- basicblock-start oid="Obs73ohZY7j9afbbdTzTshq8" -->
 Def. longueur de cohérence du spectre::
 $$
 \phantom{`}

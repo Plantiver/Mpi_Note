@@ -141,7 +141,7 @@ Def. normes usuelles de $\mathscr{C}_{0}([a,b],\mathbb{K})$::
 <!-- basicblock-start oid="ObsyGx87Pvltcpf88Q7wqvKY" -->
 Def. normes équivalentes::
 $$
-\mathscr{N}_{1}\sim \mathscr{N}_{2}\iff \exists(C_{1},C_{2})\in R_{+}^{\star^{2}},\;\forall x \in E,\;C_{1}\mathscr{N}_{1}(x)\leq \mathscr{N}_{2}(x)\leq C_{2}\mathscr{N}_{1}(x).
+\mathscr{N}_{1}\sim \mathscr{N}_{2}\iff \exists(C_{1},C_{2})\in R_{+}^{\star^{2} },\;\forall x \in E,\;C_{1}\mathscr{N}_{1}(x)\leq \mathscr{N}_{2}(x)\leq C_{2}\mathscr{N}_{1}(x).
 $$
 <!-- basicblock-end -->
 
@@ -172,7 +172,7 @@ Th. convergence et borne::
 <!-- basicblock-start oid="Obs5EA9vg8rpOox52xqNxtHh" -->
 Th. convergence coordonnée par coordonnée::
 $$
-\sum_{i=1}^{N}u_{i_{n}}e_{i}\underset{ n }{ \to }\sum_{i}l_{i}e_{i}\iff \forall i,\;u_{i_{n}}\underset{ n }{ \to }l_{i}.
+\sum_{i=1}^{N}u_{i_{n} }e_{i}\underset{ n }{ \to }\sum_{i}l_{i}e_{i}\iff \forall i,\;u_{i_{n} }\underset{ n }{ \to }l_{i}.
 $$
 <!-- basicblock-end -->
 
@@ -293,7 +293,7 @@ $$
 <!-- basicblock-start oid="Obsq7oFHboV3csguJvFpsYnx" -->
 Prop. caractérisation séquentielle de point adhérent::
 $$
-\exists(x_{n})\in X^{\mathbb{N}},\;x_{n}\underset{n}{\to}a.
+\exists(x_{n})\in X^{\mathbb{N} },\;x_{n}\underset{n}{\to}a.
 $$
 <!-- basicblock-end -->
 
@@ -314,7 +314,7 @@ $$
 <!-- basicblock-start oid="ObslwOp3H0WY6QvaJrcBfh7r" -->
 Prop. caractérisation séquentielle de densité::
 $$
-\forall e\in E,\;\exists(x_{n})\in X^{\mathbb{N}},\;x_{n}\underset{n}{\to}e.
+\forall e\in E,\;\exists(x_{n})\in X^{\mathbb{N} },\;x_{n}\underset{n}{\to}e.
 $$
 <!-- basicblock-end -->
 
@@ -335,7 +335,7 @@ $$
 <!-- basicblock-start oid="Obs3eCNMMvbTBGjWbM9xZscA" -->
 Prop. caractérisation séquentielle des fermés::
 $$
-\phantom{`}\forall(x_{n})\in X^{\mathbb{N}},\;\left( x_{n}\underset{n}{\to}x\;\implies\;x \in X \right) .\phantom{`}
+\phantom{`}\forall(x_{n})\in X^{\mathbb{N} },\;\left( x_{n}\underset{n}{\to}x\;\implies\;x \in X \right) .\phantom{`}
 $$
 <!-- basicblock-end -->
 
@@ -371,7 +371,7 @@ $$
 <!-- basicblock-start oid="ObsM5KsUpTV0bYCf6YeTc6FN" -->
 Def. ensemble compacte::
 $$
-\forall(x_{n})\in X^{\mathbb{N}},\;\exists\varphi ,\;x_{\varphi(n)}\underset{n}{\to}l\in X.
+\forall(x_{n})\in X^{\mathbb{N} },\;\exists\varphi ,\;x_{\varphi(n)}\underset{n}{\to}l\in X.
 $$
 <!-- basicblock-end -->
 
@@ -391,6 +391,6 @@ Th. caractérisation des compacts en dim finies::
 <!-- basicblock-start oid="ObsQByVkCHbmt38xQMUjXLKU" -->
 Th. de Bolzano-Weierstrass dans un EVN::
 $$
-\forall(u_{n})\in E^{\mathbb{N}},\;(\exists M,\;\forall n\in \mathbb{N},\;|u_{n}|\leq M\;\implies\;\exists l\in E,\;\exists\varphi ,\;u_{\varphi(n)}\underset{n}{\to}l).
+\forall(u_{n})\in E^{\mathbb{N} },\;(\exists M,\;\forall n\in \mathbb{N},\;|u_{n}|\leq M\;\implies\;\exists l\in E,\;\exists\varphi ,\;u_{\varphi(n)}\underset{n}{\to}l).
 $$
 <!-- basicblock-end -->

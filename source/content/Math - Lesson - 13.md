@@ -41,13 +41,15 @@ $$
 <!-- basicblock-start oid="ObsSMKrZ9zShaS5iO4s1US6p" -->
 Th. interconnection des CV::
 $$
+\phantom{`}
 \begin{array}{ccc}
-& & \boxed{\sum f_{n} \text{ CVU}} \\
+& & \boxed{\sum f_{n} \text{ CVU} } \\
  & \nearrow & & \searrow \\
-\boxed{\sum f_{n}\text{ CVN}} &  & &  & \boxed{\sum f_{n}\text{ CV}} \\
+\boxed{\sum f_{n}\text{ CVN} } &  & &  & \boxed{\sum f_{n}\text{ CV} } \\
  & \searrow &  & \nearrow \\
- &  & \boxed{\sum f_{n}\text{ CVA}}
+ &  & \boxed{\sum f_{n}\text{ CVA} }
 \end{array}
+\phantom{`}
 $$
 <!-- basicblock-end -->
 

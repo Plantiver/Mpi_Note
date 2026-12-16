@@ -107,7 +107,7 @@ $$
 <!-- basicblock-start oid="ObsCPB8osxC5I1BAbAezfwcD" -->
 Th. de Fubini positif pour interversion série/série::
 $$
-\phantom{`}a_{n,m}\geq0\;\implies\;\sum_{n}\sum_{m}a_{n,m}=\sum_{m}\sum_{n}a_{n,m}\in \bar{\mathbb{R}}_{+}.\phantom{`}
+\phantom{`}a_{n,m}\geq0\;\implies\;\sum_{n}\sum_{m}a_{n,m}=\sum_{m}\sum_{n}a_{n,m}\in \bar{\mathbb{R} }_{+}.\phantom{`}
 $$
 <!-- basicblock-end -->
 ### Th. Fubini module pour interversion série/série
@@ -131,7 +131,7 @@ $$
 \forall n\in \mathbb{N},\;f_{n}\geq 0
 \end{cases}\;\implies\;\begin{cases}
 S\in \mathcal{L}^{1}(J) \\
-\int_{J}S =\sum \int_{J}f_{n}\in {\bar{\mathbb{R}}_{+}}
+\int_{J}S =\sum \int_{J}f_{n}\in {\bar{\mathbb{R} }_{+} }
 \end{cases}
 $$
 <!-- basicblock-end -->
@@ -207,7 +207,7 @@ $$
 <!-- basicblock-start oid="ObsOJjqEPV2fv5f1qlleR0p8" -->
 Th. continuité sous l'intégrale::
 - $\forall t\in J,\;f(\cdot,t)\in \mathcal{C}^{0}(I)$
-- $\forall x \in I,\;f(x,\cdot)\in \mathcal{C^{0}_{m}}(J)$
+- $\forall x \in I,\;f(x,\cdot)\in \mathcal{C^{0}_{m} }(J)$
 - $\forall(x,t)\in I\times J,\;|f(x,t)|\leq\varphi(t)\in \mathcal{L}^{1}(J)$
 $$
 g:\begin{cases}
