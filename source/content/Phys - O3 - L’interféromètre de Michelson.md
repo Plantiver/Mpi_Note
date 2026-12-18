@@ -50,9 +50,36 @@ Par le th. de localisation, les interférences sont localisée, et se trouve là
 
 On observe une invariance par rotation, donc on observe des cercles.
 
-## 2 - Calcul de la différence de marche
+## 2 - Calcul relatif au mode lame d'air
 
-> [!note]- Démo - Calcul de la différence de marche
+> [!note]- Démo - Michelson en lame d'air
 > ![[Phys - Démo - Michelson en lame d'air]]
+
+## 3 - La figure d'interférence
+cf poly
+
+On appelle contact optique lorsque $e=0$.
+On observe les anneaux en lumière blanche.
+
+# III - Réglage en coin d'air
+## 1 - Montage et localisation
+Partons du contact optique, on incline un miroir.
+
+
+Par le théorème de localisation, les interférences se produisent proches de là où les rayons se croisent, donc proche des miroirs.
+
+Contrairement à la lame d'air, on limite au maximum les angles d'incidence, pour limiter le brouillage. On cherche un faisceau incident le plus parallèle possible, on place donc la source dans le foyer objet d'une lentille convergente.
+
+Pour observer les interférence:
+- Utiliser une lentille de projection pour conjuguer les miroirs et l'écran.
+
+La figure d'interférence est constituée de franges.
+
+## Calcul relatif au mode coin d'air
+
+> [!note]- Michelson en coin d'air
+> ![[Phys - Démo - Michelson en coin d'air]]
+
+
 
 

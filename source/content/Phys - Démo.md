@@ -4,7 +4,7 @@ deck: demo
 
 ```dataview
 table choice(contains(file.tags, "#todo"),"no","yes") as Achieved
-where contains(file.name, "Phys - Démo - ")
+where contains(file.name, "Phys - Démo - ") and !contains(file.name, "Excalidraw")
 sort file.name ASC
 ```
 

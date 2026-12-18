@@ -148,11 +148,26 @@ p=\frac{\delta}{\lambda}.
 \phantom{`}
 $$
 <!-- basicblock-end -->
-
 ##### Interfrange
+<!-- basicblock-start -->
+Def. interfrange::
+$$
+\phantom{`}
+i=\frac{\lambda}{\frac{\mathrm{d}\delta}{\mathrm{d}x}}.
+\phantom{`}
+$$
+<!-- basicblock-end -->
+Il s'agit de la distance entre deux franges de même nature.
 
 ##### Contraste
-
+<!-- basicblock-start -->
+Def. contraste::
+$$
+\phantom{`}
+C=\frac{I_{\max}-I_{\min}}{I_{\max}+I_{\min}}.
+\phantom{`}
+$$
+<!-- basicblock-end -->
 
 ##### Temps et longueur de cohérence
 
@@ -201,3 +216,4 @@ $$
 ##### Michelson en lame d'air
 [[Phys - Démo - Michelson en lame d'air]]
 ##### Coin d'air
+[[Phys - Démo - Michelson en coin d'air]]
