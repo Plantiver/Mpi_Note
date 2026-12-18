@@ -2243,13 +2243,37 @@ Heuuu, j'ai passs
 Par identité de polarisation sur le bon produit scalaire, puis on dépolarise.
 
 ---
+### 43
+a)
+Joli definition
+
+b)
+$f$ est continu par composée de tel application, et
+$$
+\begin{align*}
+f(X)&=<MX:X>&&\cr
+&=\sum_{i=1}^{n} \lambda_{i}x_{i}^{2}&&\cr
+&\geq\lambda_{mi}\|X\|.&&\cr
+\end{align*}
+$$
+c)
+Soit $m=\inf_{x \in F}\|f(x)\|$ licite car partie minorée de $\mathbb{R}$ non vide.
+On note $\mathcal{V}\subset F$ l'union des voisinages près desquels sont approchées cette borne inférieur.
+Alors $\mathcal{V}\subset B(0,)$
+
+
+---
 
 ### 44
-Mais, elle est DZ car sym réel, donc, vu que son spectre est dans {-1,1}, et que le det vaut 1, c'est soit I3, soit diag(1,-1,-1). Or, c'est pas I3, sinon ça le serait dans toute base.
-Donc sa trace c'est -1.
-
 a)
-Par le cour.
+
+$$
+\begin{align*}
+<x:v(y)>&=<x:y>-<u(x):y>&&\cr
+&=<v(x):y>&&\cr
+&=0.&&\cr
+\end{align*}
+$$
 
 b)
 En fait
@@ -2258,10 +2282,145 @@ $$
 E=\mathrm{Im}v\overset{ \bot }{ \oplus  }\mathrm{Ker}v.
 \phantom{`}
 $$
+par dimension...
 c)
+$$
+\begin{align*}
+\frac{1}{N}\sum_{k=0}^{N-1}u^{k}(x) &=\frac{1}{N}\sum_{k=0}^{N-1} x_{1}+u^{k}(v(y))&&\cr
+&=x_{1}+\frac{\sum_{k=1}^{N-1} u^{k}(y)-u^{k+1}(y)}{N}&&\cr
+&=x_{1}+\frac{y-u^{N}(y)}{N}.&&\cr
+\end{align*}
+$$
+DLR par telescopage
+
+d)
+
+---
+### 46
+a)
+si $f^{\star}=-f$:
+alors $\forall x \in E$
+$$
+\begin{align*}
+<x:f(x)>&=-<f(x): x>&&\cr
+&=0.&&\cr
+\end{align*}
+$$
+
+par $(\star)$, on a pour tout $x,y \in E$, alors
+$$
+\begin{align*}
+<f(x+y): x+y>&=<f(x): x>+<f(x):y>+<f(y): x>+<f(y): y>&&\cr
+0&=<x:f^{\star}(y)>+<x:f(y)>.&&\cr
+\end{align*}
+$$
+
+b)
+Ainsi, si $\mathcal{M}_{\mathscr{B}}(f)\in \mathcal{A}_{n}(\mathbb{R})$, alors
+
+c)
+Soit $x \in \mathrm{Ker}f$ et $f(y)\in \mathrm{Im}f$, alors
+$$
+\phantom{`}
+<x:f(y)>=-<f(x):y> =0.
+\phantom{`}
+$$
+Trivialement, $f(\mathrm{Im}f)\subset \mathrm{Im}f$.
+montrons que c'est une égalité.
+Par l'injectivité de $v=f_{|\mathrm{Im}f}$ induite.
+Soit $f(x)\in \mathrm{Im}f,\;v(f(x))=0\implies<x:f^{2}(x)> =0\implies-<f(x):f(x)> =0.$
+Donc injective par théorème des noyaux et égalité des dimensions finies
+De plus, par $(\star)$, l'anti-symétrie passe à l'induction.
+
+donc
+$$
+\begin{align*}
+\det(v)&=\det(v^{\star})&&\cr
+&=\det(-v)&&\cr
+&=(-1)^{k}\det(v)&&\cr
+\end{align*}
+$$
+Donc $k=\mathrm{dim}\mathrm{Im}f$ est pair.
 
 
+---
+### 56
+a)
+Comment ça symétrique???
+Correc, par la caractérisation de se balader dans les produits scalaires.
 
+$$
+\phantom{`}
+\forall x\not=0,\;<x:f(x)> =\sum_{i=1}^{n} <x:u_{i}>^{2}>0.
+\phantom{`}
+$$
+Donc $f\in \mathcal{S}_{n}^{++}$, donc son spectre est strictement positif.
+b)
+Donc il existe $\mathscr{B}$ BON tq $\mathcal{M}_{\mathscr{B}}(f)$ soit diag, on prends donc $g$ associé à la matrice des racines des valeurs dans cette base.
+
+
+---
+### 57
+
+$$
+\begin{align*}
+\left| \mathrm{tr}(AU) \right| &=\left| \mathrm{tr}(PDP^{T}U) \right| &&\cr
+&=\left| \mathrm{tr}(D\underbrace{ P^{T}UP }_{ :=O\in \mathcal{O}_{n} }) \right| &&\cr
+&=\left| \mathrm{tr}(DO) \right| &&\cr
+&=\left| \sum_{i=1}^{n} \lambda_{i}o_{i,i} \right| &&\cr
+&\leq \sum_{i=1}^{n} \lambda_{i}\left| o_{i,i} \right| &&\cr
+&\leq \sum_{i=1}^{n} \lambda_{i}=\mathrm{tr}A.&&\cr
+\end{align*}
+$$
+
+
+---
+### 66
+a)
+Directement
+$$
+\phantom{`}
+\forall x\not=0,\;<x:f(x)>\geq\alpha\|x\|>0.
+\phantom{`}
+$$
+b)
+Soit $\lambda \in \mathrm{Sp}f$, et $x \in E_{\lambda}(f)\setminus \mathrm{Set}( 0 )$, alors
+$$
+\phantom{`}
+\alpha\|x\|\leq\lambda\|x\|\leq\beta\|x\|.
+\phantom{`}
+$$
+Donc $\lambda \in[\alpha;\beta]$.
+
+c)
+On revient au somme partielle
+Par théorème spectrale, on prends $\mathscr{B}$ une BON de vecteurs propres tq
+Et donc
+$$
+\phantom{`}
+\mathcal{M}_{\mathscr{B}}(S)=\begin{pmatrix}
+\sum\frac{(-1)^{n}\lambda_{1}^{n}}{n} \\
+ & \ddots \\
+ &  & \sum\frac{(-1)^{n}\lambda_{k}^{n}}{n}
+\end{pmatrix}=\begin{pmatrix}
+\ln(1+\lambda_{1}) \\
+ & \ddots \\
+ &  & \ln(1+\lambda_{k})
+\end{pmatrix}
+\phantom{`}
+$$
+
+d)
+$\frac{(-1)^{k}f^{k}}{k}\in \mathcal{S}_{n}\implies \sum_{k=1}^{N}\frac{(-1)^{k}f^{k}}{k}\in \mathcal{S}_{n}\implies g\in \mathcal{S}_{n}$.
+Par OPALG et $\mathcal{S}_{n}$ fermé.
+
+e)
+et donc, par c), on obtient
+$$
+\phantom{`}
+e^{g}=id+f.
+\phantom{`}
+$$
 
 
 ---

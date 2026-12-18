@@ -5,20 +5,20 @@ deck: phys
 # I - Les trous d'Young
 ## 1 - Présentation
 
-Il s'agit d'un dispositif à deux trous de rayon $r$.
-Par diffraction, on observe un cone d'angle de demi-ouverture $\sin\theta \sim \frac{\lambda}{2r}$
+![[Pasted image 20261216114227.png]]
+[Image source](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.researchgate.net%2Ffigure%2FFentes-de-Young-et-figure-dinterferences_fig1_343654814&ved=0CBcQjRxqGAoTCLCfoKre15gDFQAAAAAdAAAAABDqAQ&opi=89978449)
 
-On observe un champ d'interférence dans le recouvrement.
-C'est un dispositif interférentiel à division du front d'onde.
-On extrait des rayons différents d'un même faisceau lumineux.
+C'est un dispositif de diffraction qui nous permet d'étudier le comportement ondulatoire de la lumière. Son principe de fonctionnement repose sur la division du front d'onde, ce qui permet de créer les figures d'interférences observées.
 
 On observe des interférences de partout dans le champs d'interférence, on dit qu'elle sont délocalisées.
 
 **Rq:**
-On a les trous d'Young, et les fentes d'Young.
-Pour les fentes, on observe une invariance par translation verticale, alors que pour les trous, on observe une diffraction circulaire.
+Il existe un montage similaire avec des trous à la place des fentes, pour lequel on observe des cercles comme figures d'interférences plutôt que des barres verticales.
+[En savoir plus.](https://mchampion.fr/cours/O2%20-%20Trous%20d%27Young.pdf)
 
 ## 2 - Expression de l'intensité lumineuse
+
+#todo Les fentes d'Young
 
 > [!note]- Les trous d'Young
 > ![[Phys - Démo - Les trous d'Young]]
@@ -166,51 +166,6 @@ cf image du poly
 pour $\delta>\delta_{c}$, on observe du **blanc d'ordre supérieur**, car si l'on regarde son spectre, il est cannelé: certaines longueurs d'ondes sont absentes car sont en interférences destructives.
 
 ## 2 - La source de lumière spatialement étendue: cohérence spatiale
-Prenons une source étendu
-Joli schema
 
-Chaque point de la source émet des photons différents !
-Donc les rayons issus de 2 points différents sont incohérent.
-Prenons une source de type porte.
-$$
-\phantom{`}
-\mathrm{d}I=A\left( 1+\cos\left( \frac{2\pi}{\lambda}\delta_{x} \right) \right)\mathrm{d}X.
-\phantom{`}
-$$
-avec
-$$
-\phantom{`}
-\delta_{x}=\frac{ax}{D}+\delta_{\text{avant}}
-\phantom{`}
-$$
-Par symétrie de la figure, on a
-$$
-\phantom{`}
-\delta_{\text{avant}}=\frac{aX}{l}
-\phantom{`}
-$$
-Et donc
-$$
-\begin{align*}
-I&=\int_{b}^{b} A\left( 1+\cos\left( \frac{2\pi}{\lambda}\left( \frac{ax}{D}+\frac{aX}{l} \right) \right) \right)\mathrm{d}X&&\cr
-&=Ab+A\left[ \frac{\lambda l}{2\pi a}\sin\left( \frac{2\pi}{\lambda}\left( \frac{ax}{D}+\frac{aX}{l} \right) \right) \right]_{-\frac{b}{2}}^{b/2}&&\cr
-&=Ab+\frac{A\lambda l}{\pi a}\sin\left( \frac{\pi ab}{\lambda l} \right)\cos\left( \frac{2\pi ax}{\lambda D} \right)&&\cr
-&=\underbrace{ I_{0} }_{ Ab }\left[ 1+\frac{\lambda l}{\pi ab}\sin\left( \frac{\pi ab}{\lambda l} \right)\cos\left( \frac{2\pi ax}{\lambda D} \right) \right] &&\cr
-&=I_{0}\left[ 1+\underbrace{ C }_{ \mathrm{sinc}\left( \frac{\pi ab}{\lambda l} \right) }\cos\left( \frac{2\pi ax}{\lambda D} \right) \right] &&\cr
-\end{align*}
-$$
-avec $C$ le contraste.
-
-Si $C$ est petit, on ne voit pas bien la différence entre les maximums et les minimums, il y a brouillage complet dans la figure d'interférence.
-
-Le première interférence intervient pour
-$$
-\phantom{`}
-ab=\lambda l
-\phantom{`}
-$$
-**Critère qualitatif:**
-...
-
-
-Si $C<0$, la luminosité est bien + faible et le contraste est inversé.
+> [!note]- Source spatialement étendue
+> ![[Phys - Démo - Source spatialement étendue]]

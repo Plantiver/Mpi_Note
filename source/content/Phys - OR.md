@@ -139,14 +139,20 @@ $$
 Def. cohérence::
 - Deux rayons issues de la même source.
 <!-- basicblock-end -->
-
-
+##### Ordre d'interférence
+<!-- basicblock-start oid="ObsCSFbHnY6AO90rl8tXz4Sn" -->
+Def. ordre d'interférence::
+$$
+\phantom{`}
+p=\frac{\delta}{\lambda}.
+\phantom{`}
+$$
+<!-- basicblock-end -->
 
 ##### Interfrange
 
 ##### Contraste
 
-##### Ordre d'interférence
 
 ##### Temps et longueur de cohérence
 
@@ -176,16 +182,22 @@ Def. cohérence::
 ##### Condition de réflexion totale
 
 ##### Démo de Fresnel
-
-##### Les trous d'Young
-
-##### Lame d'air
-
-##### Coin d'air
-
+[[Phys - Démo - Formule de Fresnel]]
 ##### Calcul du brouillage par intégration du spectre ou de l'espace
 
 ##### Fibre optique
 
 ##### Exploitation d'un spectre cannelé
 
+
+##### Les trous d'Young
+[[Phys - Démo - Les trous d'Young]]
+##### Les fentes d'Young
+#todo
+##### Le montage de Fraunhoffer
+[[Phys - Démo - Le montage de Faunhoffer]]
+##### Réseau de fentes rectilignes parallèles
+[[Phys - Exemple - Réseau de fentes rectilignes parallèles]]
+##### Michelson en lame d'air
+[[Phys - Démo - Michelson en lame d'air]]
+##### Coin d'air
